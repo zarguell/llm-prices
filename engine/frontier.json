@@ -18,11 +18,11 @@
   },
   "models": [
     {
-      "key": "github-copilot/claude-fable-5.2",
+      "key": "requesty/claude-fable-5.2",
       "or_id": "anthropic/claude-fable-5.2",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1531,
+      "elo": 1528,
       "n_cats": 12,
       "params_b": null
     },
@@ -31,7 +31,7 @@
       "or_id": "google/gemini-4-neon",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1491,
+      "elo": 1489,
       "n_cats": 12,
       "params_b": null
     },
@@ -45,11 +45,11 @@
       "params_b": null
     },
     {
-      "key": "jzstoken/claude-opus-5.5",
+      "key": "aigrow/claude-opus-5.5",
       "or_id": "anthropic/claude-opus-5.5",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1450,
+      "elo": 1451,
       "n_cats": 16,
       "params_b": null
     },
@@ -58,7 +58,7 @@
       "or_id": "google/gemini-4-hydrogen",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1447,
+      "elo": 1448,
       "n_cats": 11,
       "params_b": null
     },
@@ -67,12 +67,12 @@
       "or_id": "meta/muse-wonder",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1447,
+      "elo": 1446,
       "n_cats": 14,
       "params_b": null
     },
     {
-      "key": "jzstoken/claude-sonnet-5.5",
+      "key": "aigrow/claude-sonnet-5.5",
       "or_id": "anthropic/claude-sonnet-5.5",
       "hf_id": null,
       "tier": "frontier",
@@ -85,7 +85,7 @@
       "or_id": "moonshotai/kimi-k3.1-pro",
       "hf_id": "moonshotai/kimi-k3.1-pro",
       "tier": "frontier",
-      "elo": 1415,
+      "elo": 1413,
       "n_cats": 16,
       "params_b": null
     },
@@ -99,15 +99,6 @@
       "params_b": null
     },
     {
-      "key": "meta/muse-spark-1.3",
-      "or_id": "meta/muse-spark-1.3",
-      "hf_id": null,
-      "tier": "efficient",
-      "elo": 1408,
-      "n_cats": 18,
-      "params_b": null
-    },
-    {
       "key": "moonshotai/kimi-k3",
       "or_id": "moonshotai/kimi-k3",
       "hf_id": "moonshotai/kimi-k3",
@@ -117,16 +108,25 @@
       "params_b": null
     },
     {
-      "key": "xai/grok-4.7",
+      "key": "meta/muse-spark-1.3",
+      "or_id": "meta/muse-spark-1.3",
+      "hf_id": null,
+      "tier": "efficient",
+      "elo": 1407,
+      "n_cats": 18,
+      "params_b": null
+    },
+    {
+      "key": "requesty/grok-4.7",
       "or_id": "x-ai/grok-4.7",
       "hf_id": null,
       "tier": "efficient",
-      "elo": 1402,
+      "elo": 1403,
       "n_cats": 13,
       "params_b": null
     },
     {
-      "key": "tokenharbor/muse-ember",
+      "key": "concentrate/muse-ember",
       "or_id": "meta/muse-ember",
       "hf_id": null,
       "tier": "efficient",
@@ -135,7 +135,7 @@
       "params_b": null
     },
     {
-      "key": "boundless/claude-fable-5.1",
+      "key": "requesty/claude-fable-5.1",
       "or_id": "anthropic/claude-fable-5.1",
       "hf_id": null,
       "tier": "efficient",
@@ -148,7 +148,7 @@
       "or_id": "google/gemini-4-argon",
       "hf_id": null,
       "tier": "efficient",
-      "elo": 1389,
+      "elo": 1387,
       "n_cats": 14,
       "params_b": null
     },
@@ -166,12 +166,12 @@
       "or_id": "xiaomi/mimo-v2.6-pro",
       "hf_id": "xiaomi/mimo-v2.6-pro",
       "tier": "efficient",
-      "elo": 1369,
+      "elo": 1368,
       "n_cats": 8,
       "params_b": null
     },
     {
-      "key": "alibaba-token-plan-cn/glm-5.1",
+      "key": "requesty/glm-5.1",
       "or_id": "z-ai/glm-5.1",
       "hf_id": "z-ai/glm-5.1",
       "tier": "efficient",
@@ -184,16 +184,16 @@
       "or_id": "meta/muse-spark-1.2",
       "hf_id": null,
       "tier": "efficient",
-      "elo": 1359,
+      "elo": 1358,
       "n_cats": 19,
       "params_b": null
     },
     {
-      "key": "alibaba-token-plan-cn/deepseek-v4.1-flash-1017",
+      "key": "tencent-tokenhub/deepseek-v4.1-flash-1017",
       "or_id": "deepseek/deepseek-v4.1-flash-1017",
       "hf_id": "deepseek/deepseek-v4.1-flash-1017",
       "tier": "efficient",
-      "elo": 1342,
+      "elo": 1341,
       "n_cats": 9,
       "params_b": null
     },
@@ -202,7 +202,7 @@
       "or_id": "anthropic/claude-fable-5",
       "hf_id": null,
       "tier": "workhorse",
-      "elo": 1354,
+      "elo": 1353,
       "n_cats": 18,
       "params_b": null
     },
@@ -211,7 +211,7 @@
       "or_id": "meta/muse-spark-open",
       "hf_id": "meta/muse-spark-open",
       "tier": "workhorse",
-      "elo": 1352,
+      "elo": 1351,
       "n_cats": 8,
       "params_b": null
     },
@@ -220,7 +220,7 @@
       "or_id": "google/gemini-3.7-flash",
       "hf_id": null,
       "tier": "workhorse",
-      "elo": 1351,
+      "elo": 1350,
       "n_cats": 19,
       "params_b": null
     },
@@ -229,25 +229,25 @@
       "or_id": "google/gemini-3.8-flash",
       "hf_id": null,
       "tier": "workhorse",
-      "elo": 1345,
+      "elo": 1344,
       "n_cats": 18,
       "params_b": null
     },
     {
-      "key": "github-copilot/claude-haiku-5.5",
+      "key": "cortecs/claude-haiku-5.5",
       "or_id": "anthropic/claude-haiku-5.5",
       "hf_id": null,
       "tier": "workhorse",
-      "elo": 1337,
+      "elo": 1336,
       "n_cats": 10,
       "params_b": null
     },
     {
-      "key": "alibaba-token-plan-cn/glm-5.3",
+      "key": "tencent-tokenhub/glm-5.3",
       "or_id": "z-ai/glm-5.3",
       "hf_id": "z-ai/glm-5.3",
       "tier": "workhorse",
-      "elo": 1336,
+      "elo": 1335,
       "n_cats": 13,
       "params_b": null
     },
@@ -256,12 +256,12 @@
       "or_id": "deepseek/deepseek-v4-flash",
       "hf_id": "deepseek/deepseek-v4-flash",
       "tier": "efficient",
-      "elo": 1248,
+      "elo": 1247,
       "n_cats": 8,
       "params_b": null
     },
     {
-      "key": "neon/llama-4-maverick",
+      "key": "digitalocean/llama-4-maverick",
       "or_id": "meta-llama/llama-4-maverick",
       "hf_id": "meta-llama/llama-4-maverick",
       "tier": "workhorse",
@@ -334,7 +334,7 @@
     }
   ],
   "_meta": {
-    "generated": "2026-12-03T11:00:09.090595+00:00",
+    "generated": "2026-12-04T11:00:09.596511+00:00",
     "total": 35,
     "by_tier": {
       "frontier": 9,

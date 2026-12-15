@@ -22,16 +22,16 @@
       "or_id": "openai/gpt-6.3-astra",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1621,
-      "n_cats": 7,
+      "elo": 1616,
+      "n_cats": 9,
       "params_b": null
     },
     {
-      "key": "tokenharbor/claude-fable-5.2",
+      "key": "aigrow/claude-fable-5.2",
       "or_id": "anthropic/claude-fable-5.2",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1505,
+      "elo": 1509,
       "n_cats": 12,
       "params_b": null
     },
@@ -49,25 +49,16 @@
       "or_id": "google/gemini-4-carbon",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1468,
+      "elo": 1466,
       "n_cats": 13,
       "params_b": null
     },
     {
-      "key": "cortecs/claude-opus-5.5",
-      "or_id": "anthropic/claude-opus-5.5",
-      "hf_id": null,
-      "tier": "frontier",
-      "elo": 1446,
-      "n_cats": 16,
-      "params_b": null
-    },
-    {
-      "key": "concentrate/muse-wonder",
+      "key": "venice/muse-wonder",
       "or_id": "meta/muse-wonder",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1446,
+      "elo": 1447,
       "n_cats": 14,
       "params_b": null
     },
@@ -81,11 +72,20 @@
       "params_b": null
     },
     {
-      "key": "cortecs/claude-sonnet-5.5",
+      "key": "aigrow/claude-opus-5.5",
+      "or_id": "anthropic/claude-opus-5.5",
+      "hf_id": null,
+      "tier": "frontier",
+      "elo": 1444,
+      "n_cats": 16,
+      "params_b": null
+    },
+    {
+      "key": "aigrow/claude-sonnet-5.5",
       "or_id": "anthropic/claude-sonnet-5.5",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1417,
+      "elo": 1416,
       "n_cats": 16,
       "params_b": null
     },
@@ -94,7 +94,7 @@
       "or_id": "openai/gpt-6.1-sol",
       "hf_id": null,
       "tier": "efficient",
-      "elo": 1412,
+      "elo": 1413,
       "n_cats": 16,
       "params_b": null
     },
@@ -103,7 +103,7 @@
       "or_id": "moonshotai/kimi-k3",
       "hf_id": "moonshotai/kimi-k3",
       "tier": "efficient",
-      "elo": 1409,
+      "elo": 1410,
       "n_cats": 20,
       "params_b": null
     },
@@ -117,7 +117,7 @@
       "params_b": null
     },
     {
-      "key": "concentrate/muse-ember",
+      "key": "tokenharbor/muse-ember",
       "or_id": "meta/muse-ember",
       "hf_id": null,
       "tier": "efficient",
@@ -130,21 +130,12 @@
       "or_id": "moonshotai/kimi-k3.1-pro",
       "hf_id": "moonshotai/kimi-k3.1-pro",
       "tier": "efficient",
-      "elo": 1405,
+      "elo": 1406,
       "n_cats": 16,
       "params_b": null
     },
     {
-      "key": "concentrate/grok-4.7",
-      "or_id": "x-ai/grok-4.7",
-      "hf_id": null,
-      "tier": "efficient",
-      "elo": 1403,
-      "n_cats": 13,
-      "params_b": null
-    },
-    {
-      "key": "boundless/claude-fable-5.1",
+      "key": "aigrow/claude-fable-5.1",
       "or_id": "anthropic/claude-fable-5.1",
       "hf_id": null,
       "tier": "efficient",
@@ -162,6 +153,15 @@
       "params_b": null
     },
     {
+      "key": "aigrow/grok-4.7",
+      "or_id": "x-ai/grok-4.7",
+      "hf_id": null,
+      "tier": "efficient",
+      "elo": 1373,
+      "n_cats": 13,
+      "params_b": null
+    },
+    {
       "key": "google/gemini-nano-banana-3",
       "or_id": "google/gemini-nano-banana-3",
       "hf_id": null,
@@ -175,7 +175,7 @@
       "or_id": "anthropic/claude-opus-5",
       "hf_id": null,
       "tier": "efficient",
-      "elo": 1369,
+      "elo": 1370,
       "n_cats": 19,
       "params_b": null
     },
@@ -184,12 +184,12 @@
       "or_id": "xiaomi/mimo-v2.6-pro",
       "hf_id": "xiaomi/mimo-v2.6-pro",
       "tier": "efficient",
-      "elo": 1369,
+      "elo": 1370,
       "n_cats": 8,
       "params_b": null
     },
     {
-      "key": "greenpt/glm-5.1",
+      "key": "llmgateway/glm-5.1",
       "or_id": "z-ai/glm-5.1",
       "hf_id": "z-ai/glm-5.1",
       "tier": "efficient",
@@ -198,11 +198,11 @@
       "params_b": null
     },
     {
-      "key": "concentrate/glm-5.4",
+      "key": "zhipuai-coding-plan/glm-5.4",
       "or_id": "z-ai/glm-5.4",
       "hf_id": null,
       "tier": "workhorse",
-      "elo": 1367,
+      "elo": 1371,
       "n_cats": 13,
       "params_b": null
     },
@@ -211,12 +211,12 @@
       "or_id": "meta/muse-spark-1.2",
       "hf_id": null,
       "tier": "workhorse",
-      "elo": 1359,
+      "elo": 1360,
       "n_cats": 19,
       "params_b": null
     },
     {
-      "key": "concentrate/muse-spark-open",
+      "key": "llmgateway/muse-spark-open",
       "or_id": "meta/muse-spark-open",
       "hf_id": "meta/muse-spark-open",
       "tier": "workhorse",
@@ -229,7 +229,7 @@
       "or_id": "anthropic/claude-fable-5",
       "hf_id": null,
       "tier": "workhorse",
-      "elo": 1353,
+      "elo": 1354,
       "n_cats": 18,
       "params_b": null
     },
@@ -238,7 +238,7 @@
       "or_id": "google/gemini-3.7-flash",
       "hf_id": null,
       "tier": "workhorse",
-      "elo": 1351,
+      "elo": 1352,
       "n_cats": 19,
       "params_b": null
     },
@@ -256,7 +256,7 @@
       "or_id": "deepseek/deepseek-v4-flash",
       "hf_id": "deepseek/deepseek-v4-flash",
       "tier": "efficient",
-      "elo": 1247,
+      "elo": 1248,
       "n_cats": 8,
       "params_b": null
     },
@@ -265,7 +265,7 @@
       "or_id": "meta-llama/llama-4-maverick",
       "hf_id": "meta-llama/llama-4-maverick",
       "tier": "workhorse",
-      "elo": 920,
+      "elo": 921,
       "n_cats": 6,
       "params_b": null
     },
@@ -334,14 +334,14 @@
     }
   ],
   "_meta": {
-    "generated": "2026-12-14T11:00:09.611420+00:00",
+    "generated": "2026-12-15T11:00:09.189758+00:00",
     "total": 35,
     "by_tier": {
       "frontier": 9,
       "efficient": 16,
       "workhorse": 10
     },
-    "benchmark_categories": 391,
+    "benchmark_categories": 393,
     "hysteresis_holds": 0,
     "cap_dropped": 93
   }

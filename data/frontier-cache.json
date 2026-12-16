@@ -2,55 +2,70 @@
  "enriched": [
   {
    "arch_modality": "text+image+file+audio->text",
-   "benchmark_count": 9,
+   "benchmark_count": 12,
    "benchmarks": {
-    "design_arena/androidnative": {
-     "elo": 1387,
+    "design_arena/3d": {
+     "elo": 1585,
      "rank": 1,
-     "win_rate": 74.1
+     "win_rate": 71.8
+    },
+    "design_arena/androidnative": {
+     "elo": 1396,
+     "rank": 1,
+     "win_rate": 74.7
     },
     "design_arena/blender3d": {
-     "elo": 1589,
+     "elo": 1594,
      "rank": 1,
-     "win_rate": 92.7
+     "win_rate": 92.4
     },
     "design_arena/codecategories": {
-     "elo": 1572,
+     "elo": 1524,
      "rank": 1,
-     "win_rate": 79.4
+     "win_rate": 66.6
     },
     "design_arena/codetovideo": {
-     "elo": 1510,
+     "elo": 1503,
      "rank": 1,
-     "win_rate": 87.7
+     "win_rate": 87.4
     },
     "design_arena/gamedev": {
-     "elo": 1616,
+     "elo": 1651,
      "rank": 1,
-     "win_rate": 86
+     "win_rate": 88
     },
     "design_arena/mobileapps": {
-     "elo": 1370,
+     "elo": 1364,
      "rank": 1,
-     "win_rate": 69.3
+     "win_rate": 69.4
     },
     "design_arena/pdf": {
-     "elo": 1296,
-     "rank": 5,
-     "win_rate": 66.7
+     "elo": 1308,
+     "rank": 2,
+     "win_rate": 68
+    },
+    "design_arena/python-pptxslides": {
+     "elo": 1244,
+     "rank": 7,
+     "win_rate": 67.2
     },
     "design_arena/spreadsheet": {
      "elo": 1073,
-     "rank": 30,
+     "rank": 31,
      "win_rate": 50
     },
-    "design_arena/website": {
-     "elo": 1468,
+    "design_arena/webapps": {
+     "elo": 1361,
      "rank": 1,
-     "win_rate": 71.8
+     "win_rate": 62.4
+    },
+    "design_arena/website": {
+     "elo": 1435,
+     "rank": 1,
+     "win_rate": 59.7
     }
    },
-   "best_elo": 1616,
+   "best_elo": 1651,
    "context": 1050000,
    "hf_id": null,
    "key": "openai/gpt-6.3-astra",
@@ -63,52 +78,57 @@
   },
   {
    "arch_modality": "text+image+file->text",
-   "benchmark_count": 12,
+   "benchmark_count": 13,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1494,
-     "rank": 1,
-     "win_rate": 74.5
+     "elo": 1487,
+     "rank": 2,
+     "win_rate": 65.5
     },
     "design_arena/androidnative": {
-     "elo": 1349,
+     "elo": 1352,
      "rank": 3,
-     "win_rate": 69.2
+     "win_rate": 69.6
     },
     "design_arena/codecategories": {
      "elo": 1462,
      "rank": 2,
-     "win_rate": 64.8
+     "win_rate": 62.8
     },
     "design_arena/codetovideo": {
-     "elo": 1443,
+     "elo": 1441,
      "rank": 2,
-     "win_rate": 83.3
+     "win_rate": 83
     },
     "design_arena/fullstack": {
-     "elo": 1463,
+     "elo": 1464,
      "rank": 1,
-     "win_rate": 71.5
+     "win_rate": 71.4
     },
     "design_arena/gamedev": {
-     "elo": 1509,
+     "elo": 1501,
      "rank": 2,
-     "win_rate": 76.7
+     "win_rate": 75.9
     },
     "design_arena/mobileapps": {
-     "elo": 1326,
+     "elo": 1325,
      "rank": 3,
-     "win_rate": 66.4
+     "win_rate": 66.3
     },
     "design_arena/pdf": {
-     "elo": 1299,
-     "rank": 3,
-     "win_rate": 64.5
+     "elo": 1294,
+     "rank": 4,
+     "win_rate": 63.9
     },
     "design_arena/spreadsheet": {
-     "elo": 1401,
+     "elo": 1395,
      "rank": 1,
      "win_rate": 73
+    },
+    "design_arena/svg": {
+     "elo": 1411,
+     "rank": 3,
+     "win_rate": 56.2
     },
     "design_arena/uicomponent": {
      "elo": 1387,
@@ -116,35 +136,35 @@
      "win_rate": 65.3
     },
     "design_arena/webapps": {
-     "elo": 1324,
-     "rank": 1,
-     "win_rate": 64.2
+     "elo": 1321,
+     "rank": 2,
+     "win_rate": 62.7
     },
     "design_arena/website": {
      "elo": 1413,
      "rank": 3,
-     "win_rate": 60.3
+     "win_rate": 59.3
     }
    },
-   "best_elo": 1509,
+   "best_elo": 1501,
    "context": 1000000,
    "hf_id": null,
-   "key": "aigrow/claude-fable-5.2",
+   "key": "github-copilot/claude-fable-5.2",
    "knowledge_cutoff": null,
    "model_id": "claude-fable-5.2",
    "or_id": "anthropic/claude-fable-5.2",
    "params_b": null,
-   "provider": "aigrow",
+   "provider": "github-copilot",
    "tier": "frontier"
   },
   {
    "arch_modality": "text+image+file+audio+video->text",
-   "benchmark_count": 13,
+   "benchmark_count": 14,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1466,
-     "rank": 2,
-     "win_rate": 73.7
+     "elo": 1458,
+     "rank": 3,
+     "win_rate": 65.4
     },
     "design_arena/asciiart": {
      "elo": 1472,
@@ -152,19 +172,19 @@
      "win_rate": 77.4
     },
     "design_arena/codeart": {
-     "elo": 1264,
+     "elo": 1259,
      "rank": 1,
-     "win_rate": 61.9
+     "win_rate": 61
     },
     "design_arena/codecategories": {
-     "elo": 1433,
-     "rank": 6,
-     "win_rate": 61.6
+     "elo": 1435,
+     "rank": 5,
+     "win_rate": 60.1
     },
     "design_arena/codetovideo": {
      "elo": 1343,
      "rank": 3,
-     "win_rate": 75.5
+     "win_rate": 75.3
     },
     "design_arena/dataviz": {
      "elo": 1339,
@@ -172,24 +192,29 @@
      "win_rate": 60.8
     },
     "design_arena/fullstack": {
-     "elo": 1383,
+     "elo": 1386,
      "rank": 5,
-     "win_rate": 61.8
+     "win_rate": 62
     },
     "design_arena/gamedev": {
-     "elo": 1396,
-     "rank": 6,
-     "win_rate": 65.3
+     "elo": 1394,
+     "rank": 7,
+     "win_rate": 65.2
     },
     "design_arena/pdf": {
-     "elo": 1296,
-     "rank": 4,
-     "win_rate": 64.7
+     "elo": 1293,
+     "rank": 5,
+     "win_rate": 64.3
     },
     "design_arena/spreadsheet": {
-     "elo": 1262,
-     "rank": 10,
-     "win_rate": 67.4
+     "elo": 1270,
+     "rank": 11,
+     "win_rate": 67.2
+    },
+    "design_arena/svg": {
+     "elo": 1386,
+     "rank": 5,
+     "win_rate": 52.2
     },
     "design_arena/uicomponent": {
      "elo": 1352,
@@ -197,14 +222,14 @@
      "win_rate": 60.8
     },
     "design_arena/webapps": {
-     "elo": 1292,
-     "rank": 5,
-     "win_rate": 62.3
+     "elo": 1293,
+     "rank": 6,
+     "win_rate": 61.5
     },
     "design_arena/website": {
-     "elo": 1385,
+     "elo": 1388,
      "rank": 8,
-     "win_rate": 56.8
+     "win_rate": 56.3
     }
    },
    "best_elo": 1472,
@@ -223,19 +248,19 @@
    "benchmark_count": 13,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1444,
-     "rank": 3,
-     "win_rate": 72.1
+     "elo": 1446,
+     "rank": 4,
+     "win_rate": 65.2
     },
     "design_arena/codecategories": {
      "elo": 1434,
-     "rank": 5,
-     "win_rate": 62.4
+     "rank": 7,
+     "win_rate": 60.5
     },
     "design_arena/codetovideo": {
-     "elo": 1249,
+     "elo": 1251,
      "rank": 7,
-     "win_rate": 62.2
+     "win_rate": 62.4
     },
     "design_arena/dataviz": {
      "elo": 1335,
@@ -243,34 +268,34 @@
      "win_rate": 60.7
     },
     "design_arena/fullstack": {
-     "elo": 1350,
+     "elo": 1348,
      "rank": 12,
-     "win_rate": 56.3
+     "win_rate": 55.9
     },
     "design_arena/gamedev": {
      "elo": 1399,
      "rank": 5,
-     "win_rate": 65.8
+     "win_rate": 65.9
     },
     "design_arena/mobileapps": {
-     "elo": 1282,
+     "elo": 1280,
      "rank": 6,
-     "win_rate": 60.4
+     "win_rate": 60
     },
     "design_arena/pdf": {
-     "elo": 1315,
+     "elo": 1314,
      "rank": 1,
-     "win_rate": 67.4
+     "win_rate": 67.5
     },
     "design_arena/spreadsheet": {
-     "elo": 1200,
-     "rank": 16,
+     "elo": 1201,
+     "rank": 17,
      "win_rate": 49.2
     },
     "design_arena/svg": {
-     "elo": 1466,
+     "elo": 1448,
      "rank": 1,
-     "win_rate": 70.1
+     "win_rate": 62.8
     },
     "design_arena/uicomponent": {
      "elo": 1367,
@@ -278,17 +303,17 @@
      "win_rate": 63.6
     },
     "design_arena/webapps": {
-     "elo": 1301,
-     "rank": 3,
-     "win_rate": 61.4
+     "elo": 1299,
+     "rank": 4,
+     "win_rate": 59.6
     },
     "design_arena/website": {
-     "elo": 1387,
-     "rank": 7,
-     "win_rate": 57.8
+     "elo": 1386,
+     "rank": 9,
+     "win_rate": 56.5
     }
    },
-   "best_elo": 1466,
+   "best_elo": 1448,
    "context": 1048576,
    "hf_id": null,
    "key": "google/gemini-4-carbon",
@@ -304,24 +329,24 @@
    "benchmark_count": 14,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1402,
-     "rank": 6,
-     "win_rate": 60.8
+     "elo": 1407,
+     "rank": 7,
+     "win_rate": 58.5
     },
     "design_arena/blender3d": {
-     "elo": 1098,
+     "elo": 1099,
      "rank": 12,
      "win_rate": 35.5
     },
     "design_arena/codecategories": {
-     "elo": 1447,
+     "elo": 1446,
      "rank": 3,
-     "win_rate": 62.6
+     "win_rate": 62.2
     },
     "design_arena/codetovideo": {
-     "elo": 1169,
+     "elo": 1168,
      "rank": 15,
-     "win_rate": 53.3
+     "win_rate": 53
     },
     "design_arena/dataviz": {
      "elo": 1292,
@@ -329,8 +354,8 @@
      "win_rate": 55.9
     },
     "design_arena/gamedev": {
-     "elo": 1384,
-     "rank": 7,
+     "elo": 1381,
+     "rank": 8,
      "win_rate": 61.7
     },
     "design_arena/htmlslides": {
@@ -341,26 +366,26 @@
     "design_arena/mobileapps": {
      "elo": 1211,
      "rank": 21,
-     "win_rate": 50.4
+     "win_rate": 50.5
     },
     "design_arena/pdf": {
-     "elo": 1193,
+     "elo": 1191,
      "rank": 24,
-     "win_rate": 49.5
+     "win_rate": 49
     },
     "design_arena/python-pptxslides": {
-     "elo": 1048,
-     "rank": 30,
-     "win_rate": 16.4
+     "elo": 1059,
+     "rank": 32,
+     "win_rate": 16.7
     },
     "design_arena/spreadsheet": {
-     "elo": 1213,
-     "rank": 15,
+     "elo": 1214,
+     "rank": 16,
      "win_rate": 44
     },
     "design_arena/svg": {
-     "elo": 1344,
-     "rank": 10,
+     "elo": 1343,
+     "rank": 14,
      "win_rate": 54.7
     },
     "design_arena/uicomponent": {
@@ -369,12 +394,12 @@
      "win_rate": 60.8
     },
     "design_arena/website": {
-     "elo": 1427,
+     "elo": 1426,
      "rank": 2,
      "win_rate": 63.6
     }
    },
-   "best_elo": 1447,
+   "best_elo": 1446,
    "context": 1048576,
    "hf_id": null,
    "key": "venice/muse-wonder",
@@ -386,13 +411,109 @@
    "tier": "frontier"
   },
   {
+   "arch_modality": "text+image+file->text",
+   "benchmark_count": 16,
+   "benchmarks": {
+    "design_arena/3d": {
+     "elo": 1438,
+     "rank": 5,
+     "win_rate": 63.2
+    },
+    "design_arena/androidnative": {
+     "elo": 1378,
+     "rank": 2,
+     "win_rate": 73.4
+    },
+    "design_arena/asciiart": {
+     "elo": 1324,
+     "rank": 8,
+     "win_rate": 62.2
+    },
+    "design_arena/blender3d": {
+     "elo": 1200,
+     "rank": 6,
+     "win_rate": 56.3
+    },
+    "design_arena/codecategories": {
+     "elo": 1439,
+     "rank": 4,
+     "win_rate": 60
+    },
+    "design_arena/codetovideo": {
+     "elo": 1323,
+     "rank": 4,
+     "win_rate": 73.3
+    },
+    "design_arena/dataviz": {
+     "elo": 1377,
+     "rank": 1,
+     "win_rate": 63.4
+    },
+    "design_arena/fullstack": {
+     "elo": 1445,
+     "rank": 2,
+     "win_rate": 68.3
+    },
+    "design_arena/gamedev": {
+     "elo": 1423,
+     "rank": 3,
+     "win_rate": 66.4
+    },
+    "design_arena/mobileapps": {
+     "elo": 1287,
+     "rank": 5,
+     "win_rate": 62
+    },
+    "design_arena/pdf": {
+     "elo": 1298,
+     "rank": 3,
+     "win_rate": 65.3
+    },
+    "design_arena/spreadsheet": {
+     "elo": 1274,
+     "rank": 10,
+     "win_rate": 53.4
+    },
+    "design_arena/svg": {
+     "elo": 1367,
+     "rank": 7,
+     "win_rate": 52
+    },
+    "design_arena/uicomponent": {
+     "elo": 1358,
+     "rank": 4,
+     "win_rate": 62.1
+    },
+    "design_arena/webapps": {
+     "elo": 1303,
+     "rank": 3,
+     "win_rate": 62.6
+    },
+    "design_arena/website": {
+     "elo": 1381,
+     "rank": 10,
+     "win_rate": 55.4
+    }
+   },
+   "best_elo": 1445,
+   "context": 1000000,
+   "hf_id": null,
+   "key": "cortecs/claude-opus-5.5",
+   "knowledge_cutoff": null,
+   "model_id": "claude-opus-5.5",
+   "or_id": "anthropic/claude-opus-5.5",
+   "params_b": null,
+   "provider": "cortecs",
+   "tier": "frontier"
+  },
+  {
    "arch_modality": "text+image+file+audio+video->text",
    "benchmark_count": 12,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1390,
-     "rank": 9,
-     "win_rate": 66.5
+     "elo": 1382,
+     "rank": 11,
+     "win_rate": 57.2
     },
     "design_arena/asciiart": {
      "elo": 1445,
@@ -400,14 +521,14 @@
      "win_rate": 72.7
     },
     "design_arena/codecategories": {
-     "elo": 1379,
-     "rank": 15,
-     "win_rate": 53.5
+     "elo": 1376,
+     "rank": 16,
+     "win_rate": 52.4
     },
     "design_arena/codetovideo": {
-     "elo": 1265,
+     "elo": 1262,
      "rank": 6,
-     "win_rate": 64.9
+     "win_rate": 64.2
     },
     "design_arena/dataviz": {
      "elo": 1289,
@@ -415,29 +536,29 @@
      "win_rate": 55.6
     },
     "design_arena/gamedev": {
-     "elo": 1321,
-     "rank": 13,
-     "win_rate": 51.3
+     "elo": 1318,
+     "rank": 14,
+     "win_rate": 51.2
     },
     "design_arena/mobileapps": {
      "elo": 1252,
      "rank": 8,
-     "win_rate": 55
+     "win_rate": 54.7
     },
     "design_arena/pdf": {
-     "elo": 1261,
+     "elo": 1257,
      "rank": 11,
-     "win_rate": 60.4
+     "win_rate": 60
     },
     "design_arena/spreadsheet": {
      "elo": 1180,
-     "rank": 19,
+     "rank": 20,
      "win_rate": 48.3
     },
     "design_arena/svg": {
-     "elo": 1362,
-     "rank": 6,
-     "win_rate": 58.1
+     "elo": 1364,
+     "rank": 8,
+     "win_rate": 58.3
     },
     "design_arena/uicomponent": {
      "elo": 1319,
@@ -445,9 +566,9 @@
      "win_rate": 53.6
     },
     "design_arena/website": {
-     "elo": 1355,
-     "rank": 19,
-     "win_rate": 53.6
+     "elo": 1354,
+     "rank": 20,
+     "win_rate": 53.5
     }
    },
    "best_elo": 1445,
@@ -462,99 +583,54 @@
    "tier": "frontier"
   },
   {
-   "arch_modality": "text+image+file->text",
-   "benchmark_count": 16,
+   "arch_modality": "text+image->text",
+   "benchmark_count": 7,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1434,
-     "rank": 4,
-     "win_rate": 65.1
-    },
-    "design_arena/androidnative": {
-     "elo": 1381,
-     "rank": 2,
-     "win_rate": 73.8
-    },
-    "design_arena/asciiart": {
-     "elo": 1324,
-     "rank": 8,
-     "win_rate": 62.2
-    },
-    "design_arena/blender3d": {
-     "elo": 1199,
+     "elo": 1421,
      "rank": 6,
-     "win_rate": 56.4
+     "win_rate": 68.8
     },
     "design_arena/codecategories": {
-     "elo": 1440,
-     "rank": 4,
-     "win_rate": 60.8
-    },
-    "design_arena/codetovideo": {
-     "elo": 1323,
-     "rank": 4,
-     "win_rate": 73.4
-    },
-    "design_arena/dataviz": {
-     "elo": 1377,
-     "rank": 1,
-     "win_rate": 63.4
-    },
-    "design_arena/fullstack": {
-     "elo": 1444,
-     "rank": 2,
-     "win_rate": 68.3
+     "elo": 1434,
+     "rank": 6,
+     "win_rate": 61.5
     },
     "design_arena/gamedev": {
-     "elo": 1426,
-     "rank": 3,
-     "win_rate": 66.5
+     "elo": 1394,
+     "rank": 6,
+     "win_rate": 64.5
     },
-    "design_arena/mobileapps": {
-     "elo": 1287,
-     "rank": 5,
-     "win_rate": 61.9
-    },
-    "design_arena/pdf": {
-     "elo": 1301,
-     "rank": 2,
-     "win_rate": 65.5
+    "design_arena/python-pptxslides": {
+     "elo": 1232,
+     "rank": 8,
+     "win_rate": 48
     },
     "design_arena/spreadsheet": {
-     "elo": 1273,
-     "rank": 9,
-     "win_rate": 53.4
-    },
-    "design_arena/svg": {
-     "elo": 1367,
-     "rank": 4,
-     "win_rate": 54.1
-    },
-    "design_arena/uicomponent": {
-     "elo": 1358,
-     "rank": 4,
-     "win_rate": 62.1
+     "elo": 1291,
+     "rank": 6,
+     "win_rate": 69.3
     },
     "design_arena/webapps": {
-     "elo": 1303,
-     "rank": 2,
-     "win_rate": 62.8
+     "elo": 1273,
+     "rank": 9,
+     "win_rate": 55.4
     },
     "design_arena/website": {
-     "elo": 1382,
-     "rank": 9,
-     "win_rate": 55.9
+     "elo": 1389,
+     "rank": 7,
+     "win_rate": 57.4
     }
    },
-   "best_elo": 1444,
-   "context": 1000000,
-   "hf_id": null,
-   "key": "aigrow/claude-opus-5.5",
+   "best_elo": 1434,
+   "context": 1048576,
+   "hf_id": "thinkingmachines/inkling-2-small",
+   "key": "cortecs/inkling-2-small",
    "knowledge_cutoff": null,
-   "model_id": "claude-opus-5.5",
-   "or_id": "anthropic/claude-opus-5.5",
+   "model_id": "inkling-2-small",
+   "or_id": "thinkingmachines/inkling-2-small",
    "params_b": null,
-   "provider": "aigrow",
+   "provider": "cortecs",
    "tier": "frontier"
   },
   {
@@ -562,14 +638,14 @@
    "benchmark_count": 16,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1390,
-     "rank": 8,
-     "win_rate": 58
+     "elo": 1399,
+     "rank": 9,
+     "win_rate": 55.7
     },
     "design_arena/androidnative": {
      "elo": 1269,
      "rank": 4,
-     "win_rate": 60.3
+     "win_rate": 60.4
     },
     "design_arena/asciiart": {
      "elo": 1379,
@@ -577,19 +653,19 @@
      "win_rate": 68.9
     },
     "design_arena/blender3d": {
-     "elo": 1209,
+     "elo": 1211,
      "rank": 4,
      "win_rate": 58.9
     },
     "design_arena/codecategories": {
      "elo": 1416,
-     "rank": 7,
-     "win_rate": 57.5
+     "rank": 8,
+     "win_rate": 56.7
     },
     "design_arena/codetovideo": {
      "elo": 1301,
      "rank": 5,
-     "win_rate": 70.2
+     "win_rate": 70
     },
     "design_arena/dataviz": {
      "elo": 1350,
@@ -597,34 +673,34 @@
      "win_rate": 62.6
     },
     "design_arena/fullstack": {
-     "elo": 1416,
+     "elo": 1417,
      "rank": 3,
      "win_rate": 62.6
     },
     "design_arena/gamedev": {
-     "elo": 1416,
+     "elo": 1414,
      "rank": 4,
-     "win_rate": 64.8
+     "win_rate": 64.9
     },
     "design_arena/mobileapps": {
-     "elo": 1246,
-     "rank": 10,
-     "win_rate": 56.7
+     "elo": 1247,
+     "rank": 9,
+     "win_rate": 56.9
     },
     "design_arena/pdf": {
-     "elo": 1263,
-     "rank": 9,
-     "win_rate": 59.9
+     "elo": 1265,
+     "rank": 8,
+     "win_rate": 60.1
     },
     "design_arena/spreadsheet": {
-     "elo": 1227,
-     "rank": 13,
+     "elo": 1229,
+     "rank": 14,
      "win_rate": 45.8
     },
     "design_arena/svg": {
-     "elo": 1337,
-     "rank": 13,
-     "win_rate": 53.3
+     "elo": 1335,
+     "rank": 16,
+     "win_rate": 53.2
     },
     "design_arena/uicomponent": {
      "elo": 1367,
@@ -632,40 +708,40 @@
      "win_rate": 61.5
     },
     "design_arena/webapps": {
-     "elo": 1283,
-     "rank": 6,
-     "win_rate": 59.4
+     "elo": 1286,
+     "rank": 7,
+     "win_rate": 59.1
     },
     "design_arena/website": {
      "elo": 1363,
-     "rank": 12,
-     "win_rate": 53.3
+     "rank": 13,
+     "win_rate": 52.8
     }
    },
-   "best_elo": 1416,
+   "best_elo": 1417,
    "context": 1000000,
    "hf_id": null,
-   "key": "aigrow/claude-sonnet-5.5",
+   "key": "cortecs/claude-sonnet-5.5",
    "knowledge_cutoff": null,
    "model_id": "claude-sonnet-5.5",
    "or_id": "anthropic/claude-sonnet-5.5",
    "params_b": null,
-   "provider": "aigrow",
-   "tier": "frontier"
+   "provider": "cortecs",
+   "tier": "efficient"
   },
   {
    "arch_modality": "text+image+file->text",
    "benchmark_count": 16,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1406,
-     "rank": 5,
-     "win_rate": 60.6
+     "elo": 1403,
+     "rank": 8,
+     "win_rate": 57.6
     },
     "design_arena/androidnative": {
-     "elo": 1176,
+     "elo": 1172,
      "rank": 19,
-     "win_rate": 48.1
+     "win_rate": 47.7
     },
     "design_arena/asciiart": {
      "elo": 1328,
@@ -673,17 +749,17 @@
      "win_rate": 62.8
     },
     "design_arena/blender3d": {
-     "elo": 1219,
+     "elo": 1222,
      "rank": 3,
      "win_rate": 59.8
     },
     "design_arena/codecategories": {
-     "elo": 1413,
-     "rank": 8,
-     "win_rate": 56.3
+     "elo": 1410,
+     "rank": 10,
+     "win_rate": 55.3
     },
     "design_arena/codetovideo": {
-     "elo": 1148,
+     "elo": 1150,
      "rank": 18,
      "win_rate": 52
     },
@@ -695,12 +771,12 @@
     "design_arena/fullstack": {
      "elo": 1296,
      "rank": 18,
-     "win_rate": 46.7
+     "win_rate": 46.6
     },
     "design_arena/gamedev": {
-     "elo": 1379,
-     "rank": 8,
-     "win_rate": 58.8
+     "elo": 1378,
+     "rank": 9,
+     "win_rate": 59
     },
     "design_arena/mobileapps": {
      "elo": 1212,
@@ -709,18 +785,18 @@
     },
     "design_arena/pdf": {
      "elo": 1158,
-     "rank": 34,
-     "win_rate": 46.1
+     "rank": 33,
+     "win_rate": 46.3
     },
     "design_arena/spreadsheet": {
-     "elo": 1191,
-     "rank": 18,
+     "elo": 1192,
+     "rank": 19,
      "win_rate": 41.9
     },
     "design_arena/svg": {
-     "elo": 1410,
+     "elo": 1413,
      "rank": 2,
-     "win_rate": 61.1
+     "win_rate": 58.1
     },
     "design_arena/uicomponent": {
      "elo": 1336,
@@ -728,14 +804,14 @@
      "win_rate": 55.9
     },
     "design_arena/webapps": {
-     "elo": 1252,
-     "rank": 14,
-     "win_rate": 55.3
+     "elo": 1254,
+     "rank": 16,
+     "win_rate": 54.8
     },
     "design_arena/website": {
-     "elo": 1362,
-     "rank": 14,
-     "win_rate": 53.1
+     "elo": 1360,
+     "rank": 15,
+     "win_rate": 52.2
     }
    },
    "best_elo": 1413,
@@ -754,9 +830,9 @@
    "benchmark_count": 20,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1336,
-     "rank": 14,
-     "win_rate": 63.3
+     "elo": 1338,
+     "rank": 15,
+     "win_rate": 63.2
     },
     "design_arena/agenticgamedev": {
      "elo": 1201,
@@ -764,7 +840,7 @@
      "win_rate": 53.9
     },
     "design_arena/androidnative": {
-     "elo": 1232,
+     "elo": 1229,
      "rank": 9,
      "win_rate": 56.5
     },
@@ -774,19 +850,19 @@
      "win_rate": 70.7
     },
     "design_arena/blender3d": {
-     "elo": 1104,
+     "elo": 1106,
      "rank": 11,
-     "win_rate": 40.3
+     "win_rate": 40.1
     },
     "design_arena/codecategories": {
-     "elo": 1410,
+     "elo": 1411,
      "rank": 9,
-     "win_rate": 60.1
+     "win_rate": 59.8
     },
     "design_arena/codetovideo": {
      "elo": 1227,
-     "rank": 9,
-     "win_rate": 59.7
+     "rank": 10,
+     "win_rate": 59.5
     },
     "design_arena/dataviz": {
      "elo": 1345,
@@ -794,19 +870,19 @@
      "win_rate": 63.5
     },
     "design_arena/fullstack": {
-     "elo": 1359,
+     "elo": 1360,
      "rank": 8,
-     "win_rate": 60.8
+     "win_rate": 60.7
     },
     "design_arena/gamedev": {
-     "elo": 1329,
-     "rank": 12,
+     "elo": 1327,
+     "rank": 13,
      "win_rate": 55
     },
     "design_arena/godotgamedev": {
-     "elo": 1188,
+     "elo": 1189,
      "rank": 13,
-     "win_rate": 49
+     "win_rate": 48.9
     },
     "design_arena/htmlslides": {
      "elo": 1162,
@@ -814,28 +890,28 @@
      "win_rate": 55.6
     },
     "design_arena/mobileapps": {
-     "elo": 1243,
+     "elo": 1242,
      "rank": 12,
      "win_rate": 56.1
     },
     "design_arena/pdf": {
-     "elo": 1263,
-     "rank": 10,
-     "win_rate": 62
+     "elo": 1261,
+     "rank": 9,
+     "win_rate": 61.7
     },
     "design_arena/python-pptxslides": {
-     "elo": 1221,
-     "rank": 9,
-     "win_rate": 53.9
+     "elo": 1210,
+     "rank": 11,
+     "win_rate": 52.9
     },
     "design_arena/spreadsheet": {
-     "elo": 1050,
-     "rank": 33,
+     "elo": 1051,
+     "rank": 34,
      "win_rate": 27.9
     },
     "design_arena/svg": {
      "elo": 1350,
-     "rank": 9,
+     "rank": 11,
      "win_rate": 59.4
     },
     "design_arena/uicomponent": {
@@ -844,17 +920,17 @@
      "win_rate": 60.5
     },
     "design_arena/webapps": {
-     "elo": 1257,
-     "rank": 13,
-     "win_rate": 58.1
+     "elo": 1259,
+     "rank": 15,
+     "win_rate": 58
     },
     "design_arena/website": {
-     "elo": 1397,
+     "elo": 1396,
      "rank": 5,
-     "win_rate": 60.2
+     "win_rate": 59.5
     }
    },
-   "best_elo": 1410,
+   "best_elo": 1411,
    "context": 1048576,
    "hf_id": "moonshotai/kimi-k3",
    "key": "moonshotai/kimi-k3",
@@ -870,14 +946,14 @@
    "benchmark_count": 18,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1348,
-     "rank": 11,
+     "elo": 1350,
+     "rank": 13,
      "win_rate": 62.6
     },
     "design_arena/androidnative": {
-     "elo": 1254,
+     "elo": 1253,
      "rank": 8,
-     "win_rate": 60.1
+     "win_rate": 59.5
     },
     "design_arena/asciiart": {
      "elo": 1325,
@@ -890,14 +966,14 @@
      "win_rate": 56.3
     },
     "design_arena/codecategories": {
-     "elo": 1406,
-     "rank": 12,
+     "elo": 1405,
+     "rank": 13,
      "win_rate": 57.7
     },
     "design_arena/codetovideo": {
-     "elo": 1163,
+     "elo": 1164,
      "rank": 16,
-     "win_rate": 51.4
+     "win_rate": 51.5
     },
     "design_arena/dataviz": {
      "elo": 1338,
@@ -905,43 +981,43 @@
      "win_rate": 58.6
     },
     "design_arena/fullstack": {
-     "elo": 1358,
+     "elo": 1359,
      "rank": 9,
      "win_rate": 60.7
     },
     "design_arena/gamedev": {
-     "elo": 1314,
-     "rank": 14,
+     "elo": 1311,
+     "rank": 16,
      "win_rate": 55.5
     },
     "design_arena/godotgamedev": {
-     "elo": 1203,
+     "elo": 1205,
      "rank": 9,
      "win_rate": 45.9
     },
     "design_arena/mobileapps": {
-     "elo": 1206,
+     "elo": 1205,
      "rank": 22,
      "win_rate": 49.8
     },
     "design_arena/pdf": {
-     "elo": 1229,
-     "rank": 16,
-     "win_rate": 55.6
+     "elo": 1233,
+     "rank": 14,
+     "win_rate": 56.2
     },
     "design_arena/python-pptxslides": {
-     "elo": 1209,
-     "rank": 12,
-     "win_rate": 50.9
+     "elo": 1194,
+     "rank": 13,
+     "win_rate": 49.4
     },
     "design_arena/spreadsheet": {
-     "elo": 1107,
-     "rank": 28,
+     "elo": 1108,
+     "rank": 29,
      "win_rate": 29.7
     },
     "design_arena/svg": {
      "elo": 1362,
-     "rank": 7,
+     "rank": 9,
      "win_rate": 54.7
     },
     "design_arena/uicomponent": {
@@ -951,8 +1027,8 @@
     },
     "design_arena/webapps": {
      "elo": 1263,
-     "rank": 11,
-     "win_rate": 55.4
+     "rank": 13,
+     "win_rate": 55
     },
     "design_arena/website": {
      "elo": 1408,
@@ -976,13 +1052,13 @@
    "benchmark_count": 6,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1343,
-     "rank": 12,
+     "elo": 1345,
+     "rank": 14,
      "win_rate": 61.5
     },
     "design_arena/codecategories": {
      "elo": 1407,
-     "rank": 10,
+     "rank": 11,
      "win_rate": 60.3
     },
     "design_arena/dataviz": {
@@ -991,8 +1067,8 @@
      "win_rate": 60.1
     },
     "design_arena/gamedev": {
-     "elo": 1301,
-     "rank": 16,
+     "elo": 1298,
+     "rank": 19,
      "win_rate": 58.8
     },
     "design_arena/uicomponent": {
@@ -1009,12 +1085,12 @@
    "best_elo": 1407,
    "context": 1048576,
    "hf_id": null,
-   "key": "tokenharbor/muse-ember",
+   "key": "concentrate/muse-ember",
    "knowledge_cutoff": null,
    "model_id": "muse-ember",
    "or_id": "meta/muse-ember",
    "params_b": null,
-   "provider": "tokenharbor",
+   "provider": "concentrate",
    "tier": "efficient"
   },
   {
@@ -1022,14 +1098,14 @@
    "benchmark_count": 16,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1396,
-     "rank": 7,
-     "win_rate": 66.3
+     "elo": 1395,
+     "rank": 10,
+     "win_rate": 57.2
     },
     "design_arena/androidnative": {
-     "elo": 1148,
+     "elo": 1145,
      "rank": 27,
-     "win_rate": 44.8
+     "win_rate": 44.5
     },
     "design_arena/asciiart": {
      "elo": 1276,
@@ -1037,12 +1113,12 @@
      "win_rate": 56.4
     },
     "design_arena/codecategories": {
-     "elo": 1406,
-     "rank": 11,
-     "win_rate": 58.9
+     "elo": 1407,
+     "rank": 12,
+     "win_rate": 57.9
     },
     "design_arena/codetovideo": {
-     "elo": 1210,
+     "elo": 1211,
      "rank": 13,
      "win_rate": 58.7
     },
@@ -1052,39 +1128,39 @@
      "win_rate": 57.1
     },
     "design_arena/fullstack": {
-     "elo": 1391,
+     "elo": 1392,
      "rank": 4,
      "win_rate": 61.9
     },
     "design_arena/gamedev": {
-     "elo": 1368,
-     "rank": 9,
+     "elo": 1365,
+     "rank": 10,
      "win_rate": 60.7
     },
     "design_arena/mobileapps": {
-     "elo": 1261,
+     "elo": 1260,
      "rank": 7,
      "win_rate": 59.4
     },
     "design_arena/pdf": {
-     "elo": 1231,
-     "rank": 14,
-     "win_rate": 56.5
+     "elo": 1228,
+     "rank": 17,
+     "win_rate": 56.1
     },
     "design_arena/python-pptxslides": {
-     "elo": 1287,
-     "rank": 3,
-     "win_rate": 60.8
+     "elo": 1328,
+     "rank": 1,
+     "win_rate": 64.7
     },
     "design_arena/spreadsheet": {
-     "elo": 1292,
-     "rank": 6,
-     "win_rate": 61.9
+     "elo": 1290,
+     "rank": 7,
+     "win_rate": 61.5
     },
     "design_arena/svg": {
-     "elo": 1367,
-     "rank": 5,
-     "win_rate": 60.2
+     "elo": 1368,
+     "rank": 6,
+     "win_rate": 60.4
     },
     "design_arena/uicomponent": {
      "elo": 1345,
@@ -1092,17 +1168,17 @@
      "win_rate": 59.1
     },
     "design_arena/webapps": {
-     "elo": 1281,
-     "rank": 7,
-     "win_rate": 59.6
+     "elo": 1284,
+     "rank": 8,
+     "win_rate": 59.4
     },
     "design_arena/website": {
-     "elo": 1375,
-     "rank": 10,
-     "win_rate": 57.1
+     "elo": 1377,
+     "rank": 11,
+     "win_rate": 56.7
     }
    },
-   "best_elo": 1406,
+   "best_elo": 1407,
    "context": 1048576,
    "hf_id": "moonshotai/kimi-k3.1-pro",
    "key": "moonshotai/kimi-k3.1-pro",
@@ -1118,8 +1194,8 @@
    "benchmark_count": 15,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1361,
-     "rank": 10,
+     "elo": 1363,
+     "rank": 12,
      "win_rate": 63.3
     },
     "design_arena/asciiart": {
@@ -1129,7 +1205,7 @@
     },
     "design_arena/codecategories": {
      "elo": 1384,
-     "rank": 13,
+     "rank": 14,
      "win_rate": 57.5
     },
     "design_arena/dataviz": {
@@ -1138,17 +1214,17 @@
      "win_rate": 62.4
     },
     "design_arena/fullstack": {
-     "elo": 1370,
+     "elo": 1371,
      "rank": 7,
      "win_rate": 57.1
     },
     "design_arena/gamedev": {
-     "elo": 1336,
-     "rank": 10,
+     "elo": 1334,
+     "rank": 11,
      "win_rate": 59.6
     },
     "design_arena/godotgamedev": {
-     "elo": 1289,
+     "elo": 1291,
      "rank": 1,
      "win_rate": 60.7
     },
@@ -1158,23 +1234,23 @@
      "win_rate": 56.4
     },
     "design_arena/mobileapps": {
-     "elo": 1245,
+     "elo": 1244,
      "rank": 11,
      "win_rate": 56.3
     },
     "design_arena/python-pptxslides": {
-     "elo": 1317,
-     "rank": 1,
+     "elo": 1314,
+     "rank": 2,
      "win_rate": 62
     },
     "design_arena/spreadsheet": {
-     "elo": 1317,
+     "elo": 1318,
      "rank": 3,
      "win_rate": 58.5
     },
     "design_arena/svg": {
-     "elo": 1342,
-     "rank": 12,
+     "elo": 1343,
+     "rank": 13,
      "win_rate": 56.6
     },
     "design_arena/uicomponent": {
@@ -1184,24 +1260,24 @@
     },
     "design_arena/webapps": {
      "elo": 1298,
-     "rank": 4,
+     "rank": 5,
      "win_rate": 58.3
     },
     "design_arena/website": {
      "elo": 1357,
-     "rank": 17,
+     "rank": 18,
      "win_rate": 55.6
     }
    },
    "best_elo": 1402,
    "context": 1000000,
    "hf_id": null,
-   "key": "aigrow/claude-fable-5.1",
+   "key": "github-copilot/claude-fable-5.1",
    "knowledge_cutoff": null,
    "model_id": "claude-fable-5.1",
    "or_id": "anthropic/claude-fable-5.1",
    "params_b": null,
-   "provider": "aigrow",
+   "provider": "github-copilot",
    "tier": "efficient"
   },
   {
@@ -1209,8 +1285,8 @@
    "benchmark_count": 15,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1328,
-     "rank": 15,
+     "elo": 1330,
+     "rank": 17,
      "win_rate": 50.5
     },
     "design_arena/agenticgamedev": {
@@ -1219,19 +1295,19 @@
      "win_rate": 51.1
     },
     "design_arena/blender3d": {
-     "elo": 1327,
+     "elo": 1329,
      "rank": 2,
      "win_rate": 66.1
     },
     "design_arena/codecategories": {
-     "elo": 1382,
-     "rank": 14,
-     "win_rate": 53.4
+     "elo": 1383,
+     "rank": 15,
+     "win_rate": 53.3
     },
     "design_arena/codetovideo": {
-     "elo": 1235,
+     "elo": 1239,
      "rank": 8,
-     "win_rate": 60.4
+     "win_rate": 60.5
     },
     "design_arena/dataviz": {
      "elo": 1318,
@@ -1239,34 +1315,34 @@
      "win_rate": 59.8
     },
     "design_arena/fullstack": {
-     "elo": 1317,
+     "elo": 1315,
      "rank": 15,
-     "win_rate": 51.9
+     "win_rate": 51.1
     },
     "design_arena/gamedev": {
-     "elo": 1336,
-     "rank": 11,
-     "win_rate": 53.1
+     "elo": 1333,
+     "rank": 12,
+     "win_rate": 53
     },
     "design_arena/mobileapps": {
-     "elo": 1226,
+     "elo": 1224,
      "rank": 14,
      "win_rate": 50.6
     },
     "design_arena/pdf": {
-     "elo": 1228,
-     "rank": 17,
-     "win_rate": 54.3
+     "elo": 1227,
+     "rank": 18,
+     "win_rate": 54
     },
     "design_arena/spreadsheet": {
-     "elo": 1124,
+     "elo": 1126,
      "rank": 27,
      "win_rate": 29.5
     },
     "design_arena/svg": {
-     "elo": 1400,
-     "rank": 3,
-     "win_rate": 61.6
+     "elo": 1388,
+     "rank": 4,
+     "win_rate": 56.9
     },
     "design_arena/uicomponent": {
      "elo": 1319,
@@ -1274,17 +1350,17 @@
      "win_rate": 57
     },
     "design_arena/webapps": {
-     "elo": 1267,
-     "rank": 10,
-     "win_rate": 48.9
+     "elo": 1264,
+     "rank": 12,
+     "win_rate": 48.1
     },
     "design_arena/website": {
-     "elo": 1367,
-     "rank": 11,
-     "win_rate": 55.3
+     "elo": 1368,
+     "rank": 12,
+     "win_rate": 55.2
     }
    },
-   "best_elo": 1400,
+   "best_elo": 1388,
    "context": 1048576,
    "hf_id": null,
    "key": "google/gemini-4-argon",
@@ -1296,102 +1372,21 @@
    "tier": "efficient"
   },
   {
-   "arch_modality": "text+image+file->text",
-   "benchmark_count": 13,
-   "benchmarks": {
-    "design_arena/3d": {
-     "elo": 1223,
-     "rank": 33,
-     "win_rate": 46.6
-    },
-    "design_arena/blender3d": {
-     "elo": 1163,
-     "rank": 7,
-     "win_rate": 60
-    },
-    "design_arena/codecategories": {
-     "elo": 1320,
-     "rank": 35,
-     "win_rate": 47.4
-    },
-    "design_arena/codetovideo": {
-     "elo": 1071,
-     "rank": 28,
-     "win_rate": 41.8
-    },
-    "design_arena/dataviz": {
-     "elo": 1218,
-     "rank": 56,
-     "win_rate": 43.5
-    },
-    "design_arena/fullstack": {
-     "elo": 1324,
-     "rank": 14,
-     "win_rate": 50.7
-    },
-    "design_arena/gamedev": {
-     "elo": 1277,
-     "rank": 24,
-     "win_rate": 50.2
-    },
-    "design_arena/mobileapps": {
-     "elo": 1240,
-     "rank": 13,
-     "win_rate": 53.8
-    },
-    "design_arena/pdf": {
-     "elo": 1217,
-     "rank": 19,
-     "win_rate": 53
-    },
-    "design_arena/spreadsheet": {
-     "elo": 1373,
-     "rank": 2,
-     "win_rate": 70
-    },
-    "design_arena/svg": {
-     "elo": 1309,
-     "rank": 20,
-     "win_rate": 48.9
-    },
-    "design_arena/uicomponent": {
-     "elo": 1271,
-     "rank": 31,
-     "win_rate": 50.1
-    },
-    "design_arena/website": {
-     "elo": 1295,
-     "rank": 51,
-     "win_rate": 45.8
-    }
-   },
-   "best_elo": 1373,
-   "context": 500000,
-   "hf_id": null,
-   "key": "aigrow/grok-4.7",
-   "knowledge_cutoff": null,
-   "model_id": "grok-4.7",
-   "or_id": "x-ai/grok-4.7",
-   "params_b": null,
-   "provider": "aigrow",
-   "tier": "efficient"
-  },
-  {
    "arch_modality": "text+image->text+image",
    "benchmark_count": 2,
    "benchmarks": {
     "design_arena/image": {
-     "elo": 1371,
+     "elo": 1372,
      "rank": 4,
-     "win_rate": 60.5
+     "win_rate": 60.6
     },
     "design_arena/imageediting": {
-     "elo": 1370,
+     "elo": 1373,
      "rank": 1,
-     "win_rate": 67
+     "win_rate": 67.3
     }
    },
-   "best_elo": 1371,
+   "best_elo": 1373,
    "context": 131072,
    "hf_id": null,
    "key": "google/gemini-nano-banana-3",
@@ -1407,9 +1402,9 @@
    "benchmark_count": 19,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1295,
-     "rank": 18,
-     "win_rate": 59.6
+     "elo": 1297,
+     "rank": 20,
+     "win_rate": 59.7
     },
     "design_arena/agenticgamedev": {
      "elo": 1203,
@@ -1417,9 +1412,9 @@
      "win_rate": 53.3
     },
     "design_arena/androidnative": {
-     "elo": 1227,
+     "elo": 1226,
      "rank": 10,
-     "win_rate": 55.9
+     "win_rate": 55.8
     },
     "design_arena/asciiart": {
      "elo": 1327,
@@ -1433,13 +1428,13 @@
     },
     "design_arena/codecategories": {
      "elo": 1370,
-     "rank": 16,
+     "rank": 17,
      "win_rate": 56.8
     },
     "design_arena/codetovideo": {
-     "elo": 1220,
+     "elo": 1222,
      "rank": 11,
-     "win_rate": 61.1
+     "win_rate": 61.2
     },
     "design_arena/dataviz": {
      "elo": 1320,
@@ -1447,17 +1442,17 @@
      "win_rate": 58.2
     },
     "design_arena/fullstack": {
-     "elo": 1353,
+     "elo": 1354,
      "rank": 10,
-     "win_rate": 57.2
+     "win_rate": 57.1
     },
     "design_arena/gamedev": {
-     "elo": 1303,
-     "rank": 15,
-     "win_rate": 57.5
+     "elo": 1301,
+     "rank": 17,
+     "win_rate": 57.6
     },
     "design_arena/godotgamedev": {
-     "elo": 1243,
+     "elo": 1245,
      "rank": 3,
      "win_rate": 54.6
     },
@@ -1467,23 +1462,23 @@
      "win_rate": 67.1
     },
     "design_arena/pdf": {
-     "elo": 1263,
-     "rank": 8,
-     "win_rate": 59.9
+     "elo": 1260,
+     "rank": 10,
+     "win_rate": 59.5
     },
     "design_arena/python-pptxslides": {
-     "elo": 1221,
-     "rank": 8,
-     "win_rate": 50.8
+     "elo": 1214,
+     "rank": 9,
+     "win_rate": 49.5
     },
     "design_arena/spreadsheet": {
-     "elo": 1223,
-     "rank": 14,
+     "elo": 1224,
+     "rank": 15,
      "win_rate": 43.8
     },
     "design_arena/svg": {
      "elo": 1355,
-     "rank": 8,
+     "rank": 10,
      "win_rate": 58.1
     },
     "design_arena/uicomponent": {
@@ -1492,13 +1487,13 @@
      "win_rate": 60.1
     },
     "design_arena/webapps": {
-     "elo": 1225,
-     "rank": 16,
-     "win_rate": 52.9
+     "elo": 1226,
+     "rank": 18,
+     "win_rate": 53
     },
     "design_arena/website": {
      "elo": 1355,
-     "rank": 18,
+     "rank": 19,
      "win_rate": 55.7
     }
    },
@@ -1514,17 +1509,98 @@
    "tier": "efficient"
   },
   {
+   "arch_modality": "text+image+file->text",
+   "benchmark_count": 13,
+   "benchmarks": {
+    "design_arena/3d": {
+     "elo": 1224,
+     "rank": 35,
+     "win_rate": 46.6
+    },
+    "design_arena/blender3d": {
+     "elo": 1163,
+     "rank": 7,
+     "win_rate": 60
+    },
+    "design_arena/codecategories": {
+     "elo": 1320,
+     "rank": 36,
+     "win_rate": 47.3
+    },
+    "design_arena/codetovideo": {
+     "elo": 1075,
+     "rank": 28,
+     "win_rate": 42
+    },
+    "design_arena/dataviz": {
+     "elo": 1218,
+     "rank": 56,
+     "win_rate": 43.5
+    },
+    "design_arena/fullstack": {
+     "elo": 1322,
+     "rank": 14,
+     "win_rate": 50.3
+    },
+    "design_arena/gamedev": {
+     "elo": 1274,
+     "rank": 26,
+     "win_rate": 50.2
+    },
+    "design_arena/mobileapps": {
+     "elo": 1237,
+     "rank": 13,
+     "win_rate": 53.6
+    },
+    "design_arena/pdf": {
+     "elo": 1211,
+     "rank": 20,
+     "win_rate": 51.8
+    },
+    "design_arena/spreadsheet": {
+     "elo": 1370,
+     "rank": 2,
+     "win_rate": 70
+    },
+    "design_arena/svg": {
+     "elo": 1307,
+     "rank": 22,
+     "win_rate": 48.7
+    },
+    "design_arena/uicomponent": {
+     "elo": 1271,
+     "rank": 31,
+     "win_rate": 50.1
+    },
+    "design_arena/website": {
+     "elo": 1294,
+     "rank": 52,
+     "win_rate": 45.7
+    }
+   },
+   "best_elo": 1370,
+   "context": 500000,
+   "hf_id": null,
+   "key": "concentrate/grok-4.7",
+   "knowledge_cutoff": null,
+   "model_id": "grok-4.7",
+   "or_id": "x-ai/grok-4.7",
+   "params_b": null,
+   "provider": "concentrate",
+   "tier": "efficient"
+  },
+  {
    "arch_modality": "text+image+audio+video->text",
    "benchmark_count": 8,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1289,
-     "rank": 21,
-     "win_rate": 57.1
+     "elo": 1291,
+     "rank": 23,
+     "win_rate": 57.2
     },
     "design_arena/codecategories": {
      "elo": 1370,
-     "rank": 17,
+     "rank": 18,
      "win_rate": 53.5
     },
     "design_arena/dataviz": {
@@ -1533,14 +1609,14 @@
      "win_rate": 58.9
     },
     "design_arena/gamedev": {
-     "elo": 1283,
-     "rank": 20,
-     "win_rate": 53.4
+     "elo": 1280,
+     "rank": 22,
+     "win_rate": 53.3
     },
     "design_arena/svg": {
      "elo": 1333,
-     "rank": 15,
-     "win_rate": 52.9
+     "rank": 17,
+     "win_rate": 52.8
     },
     "design_arena/uicomponent": {
      "elo": 1326,
@@ -1548,13 +1624,13 @@
      "win_rate": 58
     },
     "design_arena/webapps": {
-     "elo": 1250,
-     "rank": 15,
+     "elo": 1251,
+     "rank": 17,
      "win_rate": 58.2
     },
     "design_arena/website": {
      "elo": 1363,
-     "rank": 13,
+     "rank": 14,
      "win_rate": 52.5
     }
    },
@@ -1570,12 +1646,93 @@
    "tier": "efficient"
   },
   {
+   "arch_modality": "text+image+video->text",
+   "benchmark_count": 13,
+   "benchmarks": {
+    "design_arena/3d": {
+     "elo": 1306,
+     "rank": 19,
+     "win_rate": 53.3
+    },
+    "design_arena/androidnative": {
+     "elo": 1217,
+     "rank": 11,
+     "win_rate": 55.6
+    },
+    "design_arena/blender3d": {
+     "elo": 1152,
+     "rank": 8,
+     "win_rate": 57.8
+    },
+    "design_arena/codecategories": {
+     "elo": 1342,
+     "rank": 26,
+     "win_rate": 50.4
+    },
+    "design_arena/codetovideo": {
+     "elo": 1211,
+     "rank": 12,
+     "win_rate": 57.4
+    },
+    "design_arena/fullstack": {
+     "elo": 1374,
+     "rank": 6,
+     "win_rate": 60.4
+    },
+    "design_arena/gamedev": {
+     "elo": 1286,
+     "rank": 21,
+     "win_rate": 51
+    },
+    "design_arena/mobileapps": {
+     "elo": 1294,
+     "rank": 4,
+     "win_rate": 61.3
+    },
+    "design_arena/pdf": {
+     "elo": 1283,
+     "rank": 7,
+     "win_rate": 63.3
+    },
+    "design_arena/python-pptxslides": {
+     "elo": 1152,
+     "rank": 21,
+     "win_rate": 51.7
+    },
+    "design_arena/spreadsheet": {
+     "elo": 1155,
+     "rank": 24,
+     "win_rate": 48.1
+    },
+    "design_arena/uicomponent": {
+     "elo": 1307,
+     "rank": 17,
+     "win_rate": 50.4
+    },
+    "design_arena/website": {
+     "elo": 1317,
+     "rank": 34,
+     "win_rate": 49.3
+    }
+   },
+   "best_elo": 1374,
+   "context": 1048576,
+   "hf_id": null,
+   "key": "volcengine-coding-plan/glm-5.4",
+   "knowledge_cutoff": null,
+   "model_id": "glm-5.4",
+   "or_id": "z-ai/glm-5.4",
+   "params_b": null,
+   "provider": "volcengine-coding-plan",
+   "tier": "workhorse"
+  },
+  {
    "arch_modality": "text->text",
    "benchmark_count": 23,
    "benchmarks": {
     "design_arena/3d": {
      "elo": 1336,
-     "rank": 13,
+     "rank": 16,
      "win_rate": 62.6
     },
     "design_arena/agenticgamedev": {
@@ -1604,7 +1761,7 @@
      "win_rate": 53.3
     },
     "design_arena/androidnative": {
-     "elo": 1157,
+     "elo": 1155,
      "rank": 24,
      "win_rate": 51.7
     },
@@ -1615,8 +1772,8 @@
     },
     "design_arena/codecategories": {
      "elo": 1314,
-     "rank": 42,
-     "win_rate": 52.9
+     "rank": 43,
+     "win_rate": 52.8
     },
     "design_arena/dataviz": {
      "elo": 1366,
@@ -1624,17 +1781,17 @@
      "win_rate": 67
     },
     "design_arena/fullstack": {
-     "elo": 1213,
+     "elo": 1214,
      "rank": 33,
      "win_rate": 52.9
     },
     "design_arena/gamedev": {
-     "elo": 1228,
-     "rank": 36,
+     "elo": 1226,
+     "rank": 38,
      "win_rate": 54.6
     },
     "design_arena/godotgamedev": {
-     "elo": 1017,
+     "elo": 1020,
      "rank": 34,
      "win_rate": 37.9
     },
@@ -1645,7 +1802,7 @@
     },
     "design_arena/mobileapps": {
      "elo": 1146,
-     "rank": 39,
+     "rank": 38,
      "win_rate": 49.8
     },
     "design_arena/pdf": {
@@ -1670,7 +1827,7 @@
     },
     "design_arena/svg": {
      "elo": 1259,
-     "rank": 31,
+     "rank": 33,
      "win_rate": 54.8
     },
     "design_arena/uicomponent": {
@@ -1679,8 +1836,8 @@
      "win_rate": 54.9
     },
     "design_arena/webapps": {
-     "elo": 1135,
-     "rank": 34,
+     "elo": 1136,
+     "rank": 36,
      "win_rate": 50.4
     },
     "design_arena/website": {
@@ -1692,93 +1849,12 @@
    "best_elo": 1366,
    "context": 204800,
    "hf_id": "z-ai/glm-5.1",
-   "key": "llmgateway/glm-5.1",
+   "key": "huawei-maas/glm-5.1",
    "knowledge_cutoff": null,
    "model_id": "glm-5.1",
    "or_id": "z-ai/glm-5.1",
    "params_b": null,
-   "provider": "llmgateway",
-   "tier": "efficient"
-  },
-  {
-   "arch_modality": "text+image+video->text",
-   "benchmark_count": 13,
-   "benchmarks": {
-    "design_arena/3d": {
-     "elo": 1309,
-     "rank": 17,
-     "win_rate": 53.7
-    },
-    "design_arena/androidnative": {
-     "elo": 1212,
-     "rank": 12,
-     "win_rate": 55.9
-    },
-    "design_arena/blender3d": {
-     "elo": 1149,
-     "rank": 8,
-     "win_rate": 58.1
-    },
-    "design_arena/codecategories": {
-     "elo": 1343,
-     "rank": 25,
-     "win_rate": 50.5
-    },
-    "design_arena/codetovideo": {
-     "elo": 1210,
-     "rank": 12,
-     "win_rate": 57.5
-    },
-    "design_arena/fullstack": {
-     "elo": 1371,
-     "rank": 6,
-     "win_rate": 60.5
-    },
-    "design_arena/gamedev": {
-     "elo": 1294,
-     "rank": 19,
-     "win_rate": 51.7
-    },
-    "design_arena/mobileapps": {
-     "elo": 1298,
-     "rank": 4,
-     "win_rate": 61.8
-    },
-    "design_arena/pdf": {
-     "elo": 1283,
-     "rank": 6,
-     "win_rate": 63.3
-    },
-    "design_arena/python-pptxslides": {
-     "elo": 1160,
-     "rank": 19,
-     "win_rate": 52
-    },
-    "design_arena/spreadsheet": {
-     "elo": 1155,
-     "rank": 23,
-     "win_rate": 48.1
-    },
-    "design_arena/uicomponent": {
-     "elo": 1307,
-     "rank": 17,
-     "win_rate": 50.4
-    },
-    "design_arena/website": {
-     "elo": 1317,
-     "rank": 33,
-     "win_rate": 49.3
-    }
-   },
-   "best_elo": 1371,
-   "context": 1048576,
-   "hf_id": null,
-   "key": "zhipuai-coding-plan/glm-5.4",
-   "knowledge_cutoff": null,
-   "model_id": "glm-5.4",
-   "or_id": "z-ai/glm-5.4",
-   "params_b": null,
-   "provider": "zhipuai-coding-plan",
+   "provider": "huawei-maas",
    "tier": "workhorse"
   },
   {
@@ -1786,8 +1862,8 @@
    "benchmark_count": 19,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1253,
-     "rank": 26,
+     "elo": 1255,
+     "rank": 28,
      "win_rate": 51.6
     },
     "design_arena/agenticgamedev": {
@@ -1796,9 +1872,9 @@
      "win_rate": 43.1
     },
     "design_arena/androidnative": {
-     "elo": 1188,
+     "elo": 1186,
      "rank": 16,
-     "win_rate": 51.8
+     "win_rate": 51.7
     },
     "design_arena/asciiart": {
      "elo": 1251,
@@ -1812,13 +1888,13 @@
     },
     "design_arena/codecategories": {
      "elo": 1360,
-     "rank": 18,
+     "rank": 19,
      "win_rate": 52.4
     },
     "design_arena/codetovideo": {
-     "elo": 1061,
+     "elo": 1063,
      "rank": 30,
-     "win_rate": 38.5
+     "win_rate": 38.7
     },
     "design_arena/dataviz": {
      "elo": 1323,
@@ -1826,13 +1902,13 @@
      "win_rate": 57.3
     },
     "design_arena/fullstack": {
-     "elo": 1251,
+     "elo": 1252,
      "rank": 25,
-     "win_rate": 46.5
+     "win_rate": 46.4
     },
     "design_arena/gamedev": {
-     "elo": 1263,
-     "rank": 26,
+     "elo": 1260,
+     "rank": 28,
      "win_rate": 50.3
     },
     "design_arena/htmlslides": {
@@ -1848,21 +1924,21 @@
     "design_arena/pdf": {
      "elo": 1141,
      "rank": 40,
-     "win_rate": 42.6
+     "win_rate": 42.7
     },
     "design_arena/python-pptxslides": {
-     "elo": 1155,
-     "rank": 20,
+     "elo": 1148,
+     "rank": 23,
      "win_rate": 48.1
     },
     "design_arena/spreadsheet": {
      "elo": 1056,
-     "rank": 31,
+     "rank": 32,
      "win_rate": 43.1
     },
     "design_arena/svg": {
      "elo": 1316,
-     "rank": 19,
+     "rank": 21,
      "win_rate": 53.5
     },
     "design_arena/uicomponent": {
@@ -1871,13 +1947,13 @@
      "win_rate": 52.1
     },
     "design_arena/webapps": {
-     "elo": 1178,
-     "rank": 24,
+     "elo": 1179,
+     "rank": 26,
      "win_rate": 49.3
     },
     "design_arena/website": {
-     "elo": 1360,
-     "rank": 15,
+     "elo": 1359,
+     "rank": 16,
      "win_rate": 52.8
     }
    },
@@ -1897,19 +1973,19 @@
    "benchmark_count": 11,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1214,
-     "rank": 37,
-     "win_rate": 43.6
+     "elo": 1213,
+     "rank": 39,
+     "win_rate": 43.1
     },
     "design_arena/codecategories": {
      "elo": 1353,
-     "rank": 20,
-     "win_rate": 50.8
+     "rank": 21,
+     "win_rate": 50.7
     },
     "design_arena/codetovideo": {
-     "elo": 1034,
+     "elo": 1038,
      "rank": 33,
-     "win_rate": 34.8
+     "win_rate": 35.3
     },
     "design_arena/dataviz": {
      "elo": 1340,
@@ -1917,29 +1993,29 @@
      "win_rate": 61.7
     },
     "design_arena/gamedev": {
-     "elo": 1225,
-     "rank": 39,
-     "win_rate": 45.7
+     "elo": 1223,
+     "rank": 40,
+     "win_rate": 45.6
     },
     "design_arena/mobileapps": {
-     "elo": 1217,
-     "rank": 17,
-     "win_rate": 51.2
+     "elo": 1213,
+     "rank": 19,
+     "win_rate": 50.9
     },
     "design_arena/pdf": {
-     "elo": 1137,
+     "elo": 1132,
      "rank": 41,
-     "win_rate": 43.1
+     "win_rate": 42.6
     },
     "design_arena/spreadsheet": {
      "elo": 988,
-     "rank": 44,
+     "rank": 45,
      "win_rate": 30
     },
     "design_arena/svg": {
-     "elo": 1293,
-     "rank": 22,
-     "win_rate": 48.9
+     "elo": 1290,
+     "rank": 25,
+     "win_rate": 48.7
     },
     "design_arena/uicomponent": {
      "elo": 1290,
@@ -1948,19 +2024,19 @@
     },
     "design_arena/website": {
      "elo": 1359,
-     "rank": 16,
-     "win_rate": 52.3
+     "rank": 17,
+     "win_rate": 52.2
     }
    },
    "best_elo": 1359,
    "context": 1048576,
    "hf_id": "meta/muse-spark-open",
-   "key": "llmgateway/muse-spark-open",
+   "key": "venice/muse-spark-open",
    "knowledge_cutoff": null,
    "model_id": "muse-spark-open",
    "or_id": "meta/muse-spark-open",
    "params_b": null,
-   "provider": "llmgateway",
+   "provider": "venice",
    "tier": "workhorse"
   },
   {
@@ -1968,8 +2044,8 @@
    "benchmark_count": 18,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1267,
-     "rank": 22,
+     "elo": 1269,
+     "rank": 24,
      "win_rate": 61.6
     },
     "design_arena/agenticgamedev": {
@@ -1988,7 +2064,7 @@
      "win_rate": 59.5
     },
     "design_arena/androidnative": {
-     "elo": 1257,
+     "elo": 1256,
      "rank": 7,
      "win_rate": 65.3
     },
@@ -1999,7 +2075,7 @@
     },
     "design_arena/codecategories": {
      "elo": 1354,
-     "rank": 19,
+     "rank": 20,
      "win_rate": 57.8
     },
     "design_arena/dataviz": {
@@ -2008,17 +2084,17 @@
      "win_rate": 57.8
     },
     "design_arena/fullstack": {
-     "elo": 1325,
+     "elo": 1326,
      "rank": 13,
      "win_rate": 58.2
     },
     "design_arena/gamedev": {
-     "elo": 1294,
-     "rank": 18,
+     "elo": 1291,
+     "rank": 20,
      "win_rate": 60.7
     },
     "design_arena/godotgamedev": {
-     "elo": 1254,
+     "elo": 1256,
      "rank": 2,
      "win_rate": 64.3
     },
@@ -2028,18 +2104,18 @@
      "win_rate": 63.3
     },
     "design_arena/mobileapps": {
-     "elo": 1247,
-     "rank": 9,
+     "elo": 1246,
+     "rank": 10,
      "win_rate": 60.4
     },
     "design_arena/python-pptxslides": {
-     "elo": 1266,
+     "elo": 1258,
      "rank": 4,
      "win_rate": 61.2
     },
     "design_arena/svg": {
      "elo": 1343,
-     "rank": 11,
+     "rank": 12,
      "win_rate": 62.8
     },
     "design_arena/uicomponent": {
@@ -2048,13 +2124,13 @@
      "win_rate": 58.3
     },
     "design_arena/webapps": {
-     "elo": 1219,
-     "rank": 17,
+     "elo": 1220,
+     "rank": 19,
      "win_rate": 56.3
     },
     "design_arena/website": {
-     "elo": 1339,
-     "rank": 21,
+     "elo": 1338,
+     "rank": 25,
      "win_rate": 56.3
     }
    },
@@ -2074,8 +2150,8 @@
    "benchmark_count": 19,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1257,
-     "rank": 25,
+     "elo": 1259,
+     "rank": 27,
      "win_rate": 53
     },
     "design_arena/agenticgamedev": {
@@ -2084,8 +2160,8 @@
      "win_rate": 52
     },
     "design_arena/androidnative": {
-     "elo": 1213,
-     "rank": 11,
+     "elo": 1212,
+     "rank": 12,
      "win_rate": 53.1
     },
     "design_arena/asciiart": {
@@ -2094,17 +2170,17 @@
      "win_rate": 52.7
     },
     "design_arena/blender3d": {
-     "elo": 1065,
+     "elo": 1068,
      "rank": 15,
      "win_rate": 47.1
     },
     "design_arena/codecategories": {
-     "elo": 1352,
-     "rank": 21,
+     "elo": 1351,
+     "rank": 22,
      "win_rate": 53.4
     },
     "design_arena/codetovideo": {
-     "elo": 1145,
+     "elo": 1147,
      "rank": 19,
      "win_rate": 50.6
     },
@@ -2114,22 +2190,22 @@
      "win_rate": 54.3
     },
     "design_arena/fullstack": {
-     "elo": 1250,
+     "elo": 1251,
      "rank": 26,
      "win_rate": 43
     },
     "design_arena/gamedev": {
-     "elo": 1282,
-     "rank": 22,
+     "elo": 1279,
+     "rank": 24,
      "win_rate": 53
     },
     "design_arena/godotgamedev": {
-     "elo": 1222,
+     "elo": 1224,
      "rank": 7,
      "win_rate": 50.9
     },
     "design_arena/mobileapps": {
-     "elo": 1219,
+     "elo": 1218,
      "rank": 15,
      "win_rate": 52.8
     },
@@ -2139,18 +2215,18 @@
      "win_rate": 47.1
     },
     "design_arena/python-pptxslides": {
-     "elo": 1067,
-     "rank": 29,
+     "elo": 1060,
+     "rank": 31,
      "win_rate": 37.8
     },
     "design_arena/spreadsheet": {
-     "elo": 1004,
+     "elo": 1010,
      "rank": 41,
      "win_rate": 25.3
     },
     "design_arena/svg": {
      "elo": 1326,
-     "rank": 17,
+     "rank": 19,
      "win_rate": 53.7
     },
     "design_arena/uicomponent": {
@@ -2159,17 +2235,17 @@
      "win_rate": 51.7
     },
     "design_arena/webapps": {
-     "elo": 1187,
-     "rank": 22,
+     "elo": 1188,
+     "rank": 24,
      "win_rate": 47.4
     },
     "design_arena/website": {
      "elo": 1344,
-     "rank": 20,
+     "rank": 21,
      "win_rate": 53.5
     }
    },
-   "best_elo": 1352,
+   "best_elo": 1351,
    "context": 1048576,
    "hf_id": null,
    "key": "google/gemini-3.7-flash",
@@ -2181,118 +2257,12 @@
    "tier": "workhorse"
   },
   {
-   "arch_modality": "text+image+file+audio+video->text",
-   "benchmark_count": 18,
-   "benchmarks": {
-    "design_arena/3d": {
-     "elo": 1243,
-     "rank": 28,
-     "win_rate": 49.2
-    },
-    "design_arena/androidnative": {
-     "elo": 1076,
-     "rank": 39,
-     "win_rate": 34.9
-    },
-    "design_arena/asciiart": {
-     "elo": 1248,
-     "rank": 13,
-     "win_rate": 52.1
-    },
-    "design_arena/blender3d": {
-     "elo": 1127,
-     "rank": 10,
-     "win_rate": 46.4
-    },
-    "design_arena/codecategories": {
-     "elo": 1345,
-     "rank": 23,
-     "win_rate": 49.9
-    },
-    "design_arena/codetovideo": {
-     "elo": 1160,
-     "rank": 17,
-     "win_rate": 52.7
-    },
-    "design_arena/dataviz": {
-     "elo": 1266,
-     "rank": 32,
-     "win_rate": 51.6
-    },
-    "design_arena/fullstack": {
-     "elo": 1282,
-     "rank": 22,
-     "win_rate": 47
-    },
-    "design_arena/gamedev": {
-     "elo": 1267,
-     "rank": 25,
-     "win_rate": 50.9
-    },
-    "design_arena/godotgamedev": {
-     "elo": 1231,
-     "rank": 5,
-     "win_rate": 52.3
-    },
-    "design_arena/mobileapps": {
-     "elo": 1216,
-     "rank": 18,
-     "win_rate": 54.2
-    },
-    "design_arena/pdf": {
-     "elo": 1203,
-     "rank": 22,
-     "win_rate": 51.5
-    },
-    "design_arena/python-pptxslides": {
-     "elo": 1145,
-     "rank": 23,
-     "win_rate": 40.9
-    },
-    "design_arena/spreadsheet": {
-     "elo": 1053,
-     "rank": 32,
-     "win_rate": 42.9
-    },
-    "design_arena/svg": {
-     "elo": 1336,
-     "rank": 14,
-     "win_rate": 53.8
-    },
-    "design_arena/uicomponent": {
-     "elo": 1293,
-     "rank": 21,
-     "win_rate": 52.3
-    },
-    "design_arena/webapps": {
-     "elo": 1198,
-     "rank": 20,
-     "win_rate": 45.9
-    },
-    "design_arena/website": {
-     "elo": 1339,
-     "rank": 24,
-     "win_rate": 49.4
-    }
-   },
-   "best_elo": 1345,
-   "context": 1048576,
-   "hf_id": null,
-   "key": "google/gemini-3.8-flash",
-   "knowledge_cutoff": null,
-   "model_id": "gemini-3.8-flash",
-   "or_id": "google/gemini-3.8-flash",
-   "params_b": null,
-   "provider": "google",
-   "tier": "workhorse"
-  },
-  {
    "arch_modality": "text->text",
    "benchmark_count": 8,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 1138,
-     "rank": 70,
+     "elo": 1139,
+     "rank": 71,
      "win_rate": 49.4
     },
     "design_arena/asciiart": {
@@ -2302,7 +2272,7 @@
     },
     "design_arena/codecategories": {
      "elo": 1248,
-     "rank": 69,
+     "rank": 70,
      "win_rate": 48.9
     },
     "design_arena/dataviz": {
@@ -2311,13 +2281,13 @@
      "win_rate": 40.6
     },
     "design_arena/gamedev": {
-     "elo": 1154,
-     "rank": 69,
+     "elo": 1152,
+     "rank": 70,
      "win_rate": 50.2
     },
     "design_arena/svg": {
-     "elo": 1196,
-     "rank": 55,
+     "elo": 1197,
+     "rank": 56,
      "win_rate": 48.4
     },
     "design_arena/uicomponent": {
@@ -2327,7 +2297,7 @@
     },
     "design_arena/website": {
      "elo": 1243,
-     "rank": 71,
+     "rank": 72,
      "win_rate": 48.5
     }
    },
@@ -2347,13 +2317,13 @@
    "benchmark_count": 6,
    "benchmarks": {
     "design_arena/3d": {
-     "elo": 847,
-     "rank": 135,
+     "elo": 849,
+     "rank": 137,
      "win_rate": 40.2
     },
     "design_arena/codecategories": {
      "elo": 921,
-     "rank": 148,
+     "rank": 149,
      "win_rate": 35.8
     },
     "design_arena/dataviz": {
@@ -2362,8 +2332,8 @@
      "win_rate": 38.4
     },
     "design_arena/gamedev": {
-     "elo": 790,
-     "rank": 151,
+     "elo": 787,
+     "rank": 153,
      "win_rate": 33.7
     },
     "design_arena/uicomponent": {
@@ -2372,8 +2342,8 @@
      "win_rate": 40.8
     },
     "design_arena/website": {
-     "elo": 914,
-     "rank": 152,
+     "elo": 913,
+     "rank": 153,
      "win_rate": 34.7
     }
    },
@@ -2394,7 +2364,7 @@
    "benchmarks": {
     "design_arena/codecategories": {
      "elo": 831,
-     "rank": 152,
+     "rank": 153,
      "win_rate": 26.6
     },
     "design_arena/dataviz": {
@@ -2403,8 +2373,8 @@
      "win_rate": 39.3
     },
     "design_arena/gamedev": {
-     "elo": 725,
-     "rank": 152,
+     "elo": 723,
+     "rank": 154,
      "win_rate": 27.4
     },
     "design_arena/uicomponent": {
@@ -2414,7 +2384,7 @@
     },
     "design_arena/website": {
      "elo": 803,
-     "rank": 158,
+     "rank": 159,
      "win_rate": 23.9
     }
    },
@@ -2520,35 +2490,35 @@
    "tier": "efficient"
   }
  ],
- "fetched": "2026-12-15T11:00:09.428663+00:00",
+ "fetched": "2026-12-16T11:00:08.986868+00:00",
  "frontier": {
   "_meta": {
-   "benchmark_categories": 393,
+   "benchmark_categories": 387,
    "by_tier": {
     "efficient": 16,
     "frontier": 9,
     "workhorse": 10
    },
-   "cap_dropped": 93,
-   "generated": "2026-12-15T11:00:09.189758+00:00",
+   "cap_dropped": 95,
+   "generated": "2026-12-16T11:00:08.751079+00:00",
    "hysteresis_holds": 0,
    "total": 35
   },
   "models": [
    {
-    "elo": 1616,
+    "elo": 1651,
     "hf_id": null,
     "key": "openai/gpt-6.3-astra",
-    "n_cats": 9,
+    "n_cats": 12,
     "or_id": "openai/gpt-6.3-astra",
     "params_b": null,
     "tier": "frontier"
    },
    {
-    "elo": 1509,
+    "elo": 1501,
     "hf_id": null,
-    "key": "aigrow/claude-fable-5.2",
-    "n_cats": 12,
+    "key": "github-copilot/claude-fable-5.2",
+    "n_cats": 13,
     "or_id": "anthropic/claude-fable-5.2",
     "params_b": null,
     "tier": "frontier"
@@ -2557,13 +2527,13 @@
     "elo": 1472,
     "hf_id": null,
     "key": "google/gemini-4-neon",
-    "n_cats": 13,
+    "n_cats": 14,
     "or_id": "google/gemini-4-neon",
     "params_b": null,
     "tier": "frontier"
    },
    {
-    "elo": 1466,
+    "elo": 1448,
     "hf_id": null,
     "key": "google/gemini-4-carbon",
     "n_cats": 13,
@@ -2572,11 +2542,20 @@
     "tier": "frontier"
    },
    {
-    "elo": 1447,
+    "elo": 1446,
     "hf_id": null,
     "key": "venice/muse-wonder",
     "n_cats": 14,
     "or_id": "meta/muse-wonder",
+    "params_b": null,
+    "tier": "frontier"
+   },
+   {
+    "elo": 1445,
+    "hf_id": null,
+    "key": "cortecs/claude-opus-5.5",
+    "n_cats": 16,
+    "or_id": "anthropic/claude-opus-5.5",
     "params_b": null,
     "tier": "frontier"
    },
@@ -2590,22 +2569,22 @@
     "tier": "frontier"
    },
    {
-    "elo": 1444,
-    "hf_id": null,
-    "key": "aigrow/claude-opus-5.5",
-    "n_cats": 16,
-    "or_id": "anthropic/claude-opus-5.5",
+    "elo": 1434,
+    "hf_id": "thinkingmachines/inkling-2-small",
+    "key": "cortecs/inkling-2-small",
+    "n_cats": 7,
+    "or_id": "thinkingmachines/inkling-2-small",
     "params_b": null,
     "tier": "frontier"
    },
    {
-    "elo": 1416,
+    "elo": 1417,
     "hf_id": null,
-    "key": "aigrow/claude-sonnet-5.5",
+    "key": "cortecs/claude-sonnet-5.5",
     "n_cats": 16,
     "or_id": "anthropic/claude-sonnet-5.5",
     "params_b": null,
-    "tier": "frontier"
+    "tier": "efficient"
    },
    {
     "elo": 1413,
@@ -2617,7 +2596,7 @@
     "tier": "efficient"
    },
    {
-    "elo": 1410,
+    "elo": 1411,
     "hf_id": "moonshotai/kimi-k3",
     "key": "moonshotai/kimi-k3",
     "n_cats": 20,
@@ -2637,14 +2616,14 @@
    {
     "elo": 1407,
     "hf_id": null,
-    "key": "tokenharbor/muse-ember",
+    "key": "concentrate/muse-ember",
     "n_cats": 6,
     "or_id": "meta/muse-ember",
     "params_b": null,
     "tier": "efficient"
    },
    {
-    "elo": 1406,
+    "elo": 1407,
     "hf_id": "moonshotai/kimi-k3.1-pro",
     "key": "moonshotai/kimi-k3.1-pro",
     "n_cats": 16,
@@ -2655,14 +2634,14 @@
    {
     "elo": 1402,
     "hf_id": null,
-    "key": "aigrow/claude-fable-5.1",
+    "key": "github-copilot/claude-fable-5.1",
     "n_cats": 15,
     "or_id": "anthropic/claude-fable-5.1",
     "params_b": null,
     "tier": "efficient"
    },
    {
-    "elo": 1400,
+    "elo": 1388,
     "hf_id": null,
     "key": "google/gemini-4-argon",
     "n_cats": 15,
@@ -2672,15 +2651,6 @@
    },
    {
     "elo": 1373,
-    "hf_id": null,
-    "key": "aigrow/grok-4.7",
-    "n_cats": 13,
-    "or_id": "x-ai/grok-4.7",
-    "params_b": null,
-    "tier": "efficient"
-   },
-   {
-    "elo": 1371,
     "hf_id": null,
     "key": "google/gemini-nano-banana-3",
     "n_cats": 2,
@@ -2699,6 +2669,15 @@
    },
    {
     "elo": 1370,
+    "hf_id": null,
+    "key": "concentrate/grok-4.7",
+    "n_cats": 13,
+    "or_id": "x-ai/grok-4.7",
+    "params_b": null,
+    "tier": "efficient"
+   },
+   {
+    "elo": 1370,
     "hf_id": "xiaomi/mimo-v2.6-pro",
     "key": "xiaomi/mimo-v2.6-pro",
     "n_cats": 8,
@@ -2707,20 +2686,20 @@
     "tier": "efficient"
    },
    {
-    "elo": 1366,
-    "hf_id": "z-ai/glm-5.1",
-    "key": "llmgateway/glm-5.1",
-    "n_cats": 23,
-    "or_id": "z-ai/glm-5.1",
-    "params_b": null,
-    "tier": "efficient"
-   },
-   {
-    "elo": 1371,
+    "elo": 1374,
     "hf_id": null,
-    "key": "zhipuai-coding-plan/glm-5.4",
+    "key": "volcengine-coding-plan/glm-5.4",
     "n_cats": 13,
     "or_id": "z-ai/glm-5.4",
+    "params_b": null,
+    "tier": "workhorse"
+   },
+   {
+    "elo": 1366,
+    "hf_id": "z-ai/glm-5.1",
+    "key": "huawei-maas/glm-5.1",
+    "n_cats": 23,
+    "or_id": "z-ai/glm-5.1",
     "params_b": null,
     "tier": "workhorse"
    },
@@ -2736,7 +2715,7 @@
    {
     "elo": 1359,
     "hf_id": "meta/muse-spark-open",
-    "key": "llmgateway/muse-spark-open",
+    "key": "venice/muse-spark-open",
     "n_cats": 11,
     "or_id": "meta/muse-spark-open",
     "params_b": null,
@@ -2752,20 +2731,11 @@
     "tier": "workhorse"
    },
    {
-    "elo": 1352,
+    "elo": 1351,
     "hf_id": null,
     "key": "google/gemini-3.7-flash",
     "n_cats": 19,
     "or_id": "google/gemini-3.7-flash",
-    "params_b": null,
-    "tier": "workhorse"
-   },
-   {
-    "elo": 1345,
-    "hf_id": null,
-    "key": "google/gemini-3.8-flash",
-    "n_cats": 18,
-    "or_id": "google/gemini-3.8-flash",
     "params_b": null,
     "tier": "workhorse"
    },
@@ -2869,7 +2839,7 @@
    }
   }
  },
- "frontier_fingerprint": "a331736027d5bd032288981b76604530aeb490fd8a7b93d0d1b936a5bfe41508",
+ "frontier_fingerprint": "10dd56b295e3cc40a6d06d6143988ea8f76692fba730b52c56544b3483cd7463",
  "hf": {
   "Qwen/Qwen3.8-27B": {
    "architecture": [
@@ -2983,6 +2953,13 @@
    "license": "apache-2.0",
    "parameters_b": null
   },
+  "thinkingmachines/inkling-2-small": {
+   "architecture": [
+    "Inkling2ForConditionalGeneration"
+   ],
+   "license": "apache-2.0",
+   "parameters_b": null
+  },
   "xiaomi/mimo-v2.6-pro": {
    "architecture": [],
    "license": null,
@@ -3019,5 +2996,5 @@
    "parameters_b": null
   }
  },
- "or_model_count": 470
+ "or_model_count": 473
 }

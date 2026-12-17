@@ -41,7 +41,16 @@
       "hf_id": null,
       "tier": "frontier",
       "elo": 1472,
-      "n_cats": 14,
+      "n_cats": 15,
+      "params_b": null
+    },
+    {
+      "key": "jzstoken/claude-opus-5.5",
+      "or_id": "anthropic/claude-opus-5.5",
+      "hf_id": null,
+      "tier": "frontier",
+      "elo": 1448,
+      "n_cats": 16,
       "params_b": null
     },
     {
@@ -54,21 +63,12 @@
       "params_b": null
     },
     {
-      "key": "venice/muse-wonder",
+      "key": "concentrate/muse-wonder",
       "or_id": "meta/muse-wonder",
       "hf_id": null,
       "tier": "frontier",
       "elo": 1446,
       "n_cats": 14,
-      "params_b": null
-    },
-    {
-      "key": "cortecs/claude-opus-5.5",
-      "or_id": "anthropic/claude-opus-5.5",
-      "hf_id": null,
-      "tier": "frontier",
-      "elo": 1445,
-      "n_cats": 16,
       "params_b": null
     },
     {
@@ -90,11 +90,11 @@
       "params_b": null
     },
     {
-      "key": "cortecs/claude-sonnet-5.5",
+      "key": "jzstoken/claude-sonnet-5.5",
       "or_id": "anthropic/claude-sonnet-5.5",
       "hf_id": null,
       "tier": "efficient",
-      "elo": 1417,
+      "elo": 1419,
       "n_cats": 16,
       "params_b": null
     },
@@ -117,20 +117,11 @@
       "params_b": null
     },
     {
-      "key": "meta/muse-spark-1.3",
-      "or_id": "meta/muse-spark-1.3",
-      "hf_id": null,
-      "tier": "efficient",
-      "elo": 1408,
-      "n_cats": 18,
-      "params_b": null
-    },
-    {
       "key": "concentrate/muse-ember",
       "or_id": "meta/muse-ember",
       "hf_id": null,
       "tier": "efficient",
-      "elo": 1407,
+      "elo": 1408,
       "n_cats": 6,
       "params_b": null
     },
@@ -139,16 +130,25 @@
       "or_id": "moonshotai/kimi-k3.1-pro",
       "hf_id": "moonshotai/kimi-k3.1-pro",
       "tier": "efficient",
-      "elo": 1407,
+      "elo": 1408,
       "n_cats": 16,
       "params_b": null
     },
     {
-      "key": "github-copilot/claude-fable-5.1",
+      "key": "meta/muse-spark-1.3",
+      "or_id": "meta/muse-spark-1.3",
+      "hf_id": null,
+      "tier": "efficient",
+      "elo": 1407,
+      "n_cats": 18,
+      "params_b": null
+    },
+    {
+      "key": "korouter/claude-fable-5.1",
       "or_id": "anthropic/claude-fable-5.1",
       "hf_id": null,
       "tier": "efficient",
-      "elo": 1402,
+      "elo": 1400,
       "n_cats": 15,
       "params_b": null
     },
@@ -180,12 +180,12 @@
       "params_b": null
     },
     {
-      "key": "concentrate/grok-4.7",
+      "key": "jzstoken/grok-4.7",
       "or_id": "x-ai/grok-4.7",
       "hf_id": null,
       "tier": "efficient",
       "elo": 1370,
-      "n_cats": 13,
+      "n_cats": 14,
       "params_b": null
     },
     {
@@ -198,16 +198,25 @@
       "params_b": null
     },
     {
-      "key": "volcengine-coding-plan/glm-5.4",
+      "key": "cortecs/deepseek-v4.1-flash-1214",
+      "or_id": "deepseek/deepseek-v4.1-flash-1214",
+      "hf_id": "deepseek/deepseek-v4.1-flash-1214",
+      "tier": "workhorse",
+      "elo": 1381,
+      "n_cats": 4,
+      "params_b": null
+    },
+    {
+      "key": "cortecs/glm-5.4",
       "or_id": "z-ai/glm-5.4",
       "hf_id": null,
       "tier": "workhorse",
-      "elo": 1374,
+      "elo": 1376,
       "n_cats": 13,
       "params_b": null
     },
     {
-      "key": "huawei-maas/glm-5.1",
+      "key": "edenai/glm-5.1",
       "or_id": "z-ai/glm-5.1",
       "hf_id": "z-ai/glm-5.1",
       "tier": "workhorse",
@@ -225,11 +234,11 @@
       "params_b": null
     },
     {
-      "key": "venice/muse-spark-open",
+      "key": "edenai/muse-spark-open",
       "or_id": "meta/muse-spark-open",
       "hf_id": "meta/muse-spark-open",
       "tier": "workhorse",
-      "elo": 1359,
+      "elo": 1358,
       "n_cats": 11,
       "params_b": null
     },
@@ -243,15 +252,6 @@
       "params_b": null
     },
     {
-      "key": "google/gemini-3.7-flash",
-      "or_id": "google/gemini-3.7-flash",
-      "hf_id": null,
-      "tier": "workhorse",
-      "elo": 1351,
-      "n_cats": 19,
-      "params_b": null
-    },
-    {
       "key": "deepseek/deepseek-v4-flash",
       "or_id": "deepseek/deepseek-v4-flash",
       "hf_id": "deepseek/deepseek-v4-flash",
@@ -261,7 +261,7 @@
       "params_b": null
     },
     {
-      "key": "digitalocean/llama-4-maverick",
+      "key": "helicone/llama-4-maverick",
       "or_id": "meta-llama/llama-4-maverick",
       "hf_id": "meta-llama/llama-4-maverick",
       "tier": "workhorse",
@@ -334,15 +334,15 @@
     }
   ],
   "_meta": {
-    "generated": "2026-12-16T11:00:08.751079+00:00",
+    "generated": "2026-12-17T11:00:10.081839+00:00",
     "total": 35,
     "by_tier": {
       "frontier": 9,
       "efficient": 16,
       "workhorse": 10
     },
-    "benchmark_categories": 387,
+    "benchmark_categories": 374,
     "hysteresis_holds": 0,
-    "cap_dropped": 95
+    "cap_dropped": 96
   }
 }

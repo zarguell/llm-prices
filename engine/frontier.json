@@ -22,7 +22,7 @@
       "or_id": "openai/gpt-6.3-astra",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1646,
+      "elo": 1639,
       "n_cats": 12,
       "params_b": null
     },
@@ -31,7 +31,7 @@
       "or_id": "anthropic/claude-fable-5.2",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1498,
+      "elo": 1497,
       "n_cats": 13,
       "params_b": null
     },
@@ -81,11 +81,11 @@
       "params_b": null
     },
     {
-      "key": "llmgateway/inkling-2-small",
+      "key": "ezkielyna/inkling-2-small",
       "or_id": "thinkingmachines/inkling-2-small",
       "hf_id": "thinkingmachines/inkling-2-small",
       "tier": "frontier",
-      "elo": 1434,
+      "elo": 1433,
       "n_cats": 7,
       "params_b": null
     },
@@ -117,7 +117,7 @@
       "params_b": null
     },
     {
-      "key": "concentrate/muse-ember",
+      "key": "tokenharbor/muse-ember",
       "or_id": "meta/muse-ember",
       "hf_id": null,
       "tier": "efficient",
@@ -153,6 +153,15 @@
       "params_b": null
     },
     {
+      "key": "abacus/mistral-5-flash",
+      "or_id": "mistralai/mistral-5-flash",
+      "hf_id": "mistralai/mistral-5-flash",
+      "tier": "efficient",
+      "elo": 1395,
+      "n_cats": 2,
+      "params_b": null
+    },
+    {
       "key": "google/gemini-4-argon",
       "or_id": "google/gemini-4-argon",
       "hf_id": null,
@@ -171,16 +180,7 @@
       "params_b": null
     },
     {
-      "key": "anthropic/claude-opus-5",
-      "or_id": "anthropic/claude-opus-5",
-      "hf_id": null,
-      "tier": "efficient",
-      "elo": 1370,
-      "n_cats": 19,
-      "params_b": null
-    },
-    {
-      "key": "opencode/grok-4.7",
+      "key": "302ai/grok-4.7",
       "or_id": "x-ai/grok-4.7",
       "hf_id": null,
       "tier": "efficient",
@@ -189,25 +189,25 @@
       "params_b": null
     },
     {
-      "key": "xiaomi/mimo-v2.6-pro",
-      "or_id": "xiaomi/mimo-v2.6-pro",
-      "hf_id": "xiaomi/mimo-v2.6-pro",
+      "key": "anthropic/claude-opus-5",
+      "or_id": "anthropic/claude-opus-5",
+      "hf_id": null,
       "tier": "efficient",
       "elo": 1369,
-      "n_cats": 8,
+      "n_cats": 19,
       "params_b": null
     },
     {
-      "key": "llmgateway/deepseek-v4.1-flash-1214",
+      "key": "greenpt/deepseek-v4.1-flash-1214",
       "or_id": "deepseek/deepseek-v4.1-flash-1214",
       "hf_id": "deepseek/deepseek-v4.1-flash-1214",
       "tier": "workhorse",
-      "elo": 1380,
-      "n_cats": 4,
+      "elo": 1378,
+      "n_cats": 5,
       "params_b": null
     },
     {
-      "key": "zhipuai-coding-plan/glm-5.4",
+      "key": "zai-coding-plan/glm-5.4",
       "or_id": "z-ai/glm-5.4",
       "hf_id": null,
       "tier": "workhorse",
@@ -216,7 +216,16 @@
       "params_b": null
     },
     {
-      "key": "opencode/glm-5.1",
+      "key": "abacus/mistral-5-nano",
+      "or_id": "mistralai/mistral-5-nano",
+      "hf_id": "mistralai/mistral-5-nano",
+      "tier": "workhorse",
+      "elo": 1373,
+      "n_cats": 3,
+      "params_b": null
+    },
+    {
+      "key": "greenpt/glm-5.1",
       "or_id": "z-ai/glm-5.1",
       "hf_id": "z-ai/glm-5.1",
       "tier": "workhorse",
@@ -234,21 +243,12 @@
       "params_b": null
     },
     {
-      "key": "venice/muse-spark-open",
+      "key": "abliteratedllm/muse-spark-open",
       "or_id": "meta/muse-spark-open",
       "hf_id": "meta/muse-spark-open",
       "tier": "workhorse",
-      "elo": 1357,
+      "elo": 1358,
       "n_cats": 11,
-      "params_b": null
-    },
-    {
-      "key": "anthropic/claude-fable-5",
-      "or_id": "anthropic/claude-fable-5",
-      "hf_id": null,
-      "tier": "workhorse",
-      "elo": 1353,
-      "n_cats": 18,
       "params_b": null
     },
     {
@@ -261,7 +261,7 @@
       "params_b": null
     },
     {
-      "key": "helicone/llama-4-maverick",
+      "key": "digitalocean/llama-4-maverick",
       "or_id": "meta-llama/llama-4-maverick",
       "hf_id": "meta-llama/llama-4-maverick",
       "tier": "workhorse",
@@ -334,15 +334,15 @@
     }
   ],
   "_meta": {
-    "generated": "2026-12-20T11:00:08.678840+00:00",
+    "generated": "2026-12-21T11:00:09.136205+00:00",
     "total": 35,
     "by_tier": {
       "frontier": 9,
       "efficient": 16,
       "workhorse": 10
     },
-    "benchmark_categories": 375,
+    "benchmark_categories": 355,
     "hysteresis_holds": 0,
-    "cap_dropped": 98
+    "cap_dropped": 96
   }
 }

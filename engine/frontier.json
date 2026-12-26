@@ -22,34 +22,34 @@
       "or_id": "openai/gpt-6.3-astra",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1633,
+      "elo": 1631,
       "n_cats": 13,
       "params_b": null
     },
     {
-      "key": "github-copilot/claude-opus-5.6",
+      "key": "tokenharbor/claude-opus-5.6",
       "or_id": "anthropic/claude-opus-5.6",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1539,
+      "elo": 1532,
       "n_cats": 3,
       "params_b": null
     },
     {
-      "key": "github-copilot/claude-sonnet-5.6",
+      "key": "tokenharbor/claude-sonnet-5.6",
       "or_id": "anthropic/claude-sonnet-5.6",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1489,
+      "elo": 1486,
       "n_cats": 3,
       "params_b": null
     },
     {
-      "key": "requesty/claude-fable-5.2",
+      "key": "tokenharbor/claude-fable-5.2",
       "or_id": "anthropic/claude-fable-5.2",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1480,
+      "elo": 1481,
       "n_cats": 14,
       "params_b": null
     },
@@ -67,7 +67,7 @@
       "or_id": "google/gemini-4-carbon",
       "hf_id": null,
       "tier": "frontier",
-      "elo": 1450,
+      "elo": 1449,
       "n_cats": 14,
       "params_b": null
     },
@@ -90,7 +90,7 @@
       "params_b": null
     },
     {
-      "key": "edenai/claude-opus-5.5",
+      "key": "tokenharbor/claude-opus-5.5",
       "or_id": "anthropic/claude-opus-5.5",
       "hf_id": null,
       "tier": "efficient",
@@ -99,16 +99,7 @@
       "params_b": null
     },
     {
-      "key": "google/gemini-helium",
-      "or_id": "google/gemini-helium",
-      "hf_id": null,
-      "tier": "efficient",
-      "elo": 1435,
-      "n_cats": 8,
-      "params_b": null
-    },
-    {
-      "key": "digitalocean/inkling-2-small",
+      "key": "tokenharbor/inkling-2-small",
       "or_id": "thinkingmachines/inkling-2-small",
       "hf_id": "thinkingmachines/inkling-2-small",
       "tier": "efficient",
@@ -117,7 +108,16 @@
       "params_b": null
     },
     {
-      "key": "edenai/claude-sonnet-5.5",
+      "key": "google/gemini-helium",
+      "or_id": "google/gemini-helium",
+      "hf_id": null,
+      "tier": "efficient",
+      "elo": 1429,
+      "n_cats": 9,
+      "params_b": null
+    },
+    {
+      "key": "tokenharbor/claude-sonnet-5.5",
       "or_id": "anthropic/claude-sonnet-5.5",
       "hf_id": null,
       "tier": "efficient",
@@ -148,12 +148,12 @@
       "or_id": "moonshotai/kimi-k3.1-pro",
       "hf_id": "moonshotai/kimi-k3.1-pro",
       "tier": "efficient",
-      "elo": 1408,
+      "elo": 1409,
       "n_cats": 17,
       "params_b": null
     },
     {
-      "key": "concentrate/muse-ember",
+      "key": "tokenharbor/muse-ember",
       "or_id": "meta/muse-ember",
       "hf_id": null,
       "tier": "efficient",
@@ -171,7 +171,7 @@
       "params_b": null
     },
     {
-      "key": "requesty/claude-fable-5.1",
+      "key": "tokenharbor/claude-fable-5.1",
       "or_id": "anthropic/claude-fable-5.1",
       "hf_id": null,
       "tier": "efficient",
@@ -180,11 +180,11 @@
       "params_b": null
     },
     {
-      "key": "mistral/mistral-5-flash",
+      "key": "llmgateway/mistral-5-flash",
       "or_id": "mistralai/mistral-5-flash",
       "hf_id": "mistralai/mistral-5-flash",
       "tier": "efficient",
-      "elo": 1395,
+      "elo": 1394,
       "n_cats": 4,
       "params_b": null
     },
@@ -193,16 +193,16 @@
       "or_id": "google/gemini-4-argon",
       "hf_id": null,
       "tier": "efficient",
-      "elo": 1389,
+      "elo": 1388,
       "n_cats": 15,
       "params_b": null
     },
     {
-      "key": "tencent-tokenhub/deepseek-v4.1-flash-1214",
+      "key": "greenpt/deepseek-v4.1-flash-1214",
       "or_id": "deepseek/deepseek-v4.1-flash-1214",
       "hf_id": "deepseek/deepseek-v4.1-flash-1214",
       "tier": "workhorse",
-      "elo": 1396,
+      "elo": 1399,
       "n_cats": 9,
       "params_b": null
     },
@@ -211,30 +211,30 @@
       "or_id": "google/gemini-nano-banana-3",
       "hf_id": null,
       "tier": "workhorse",
-      "elo": 1388,
+      "elo": 1387,
       "n_cats": 2,
       "params_b": null
     },
     {
-      "key": "tencent-tokenhub/glm-5.4",
-      "or_id": "z-ai/glm-5.4",
-      "hf_id": "z-ai/glm-5.4",
+      "key": "tokenharbor/grok-4.7",
+      "or_id": "x-ai/grok-4.7",
+      "hf_id": null,
       "tier": "workhorse",
-      "elo": 1382,
-      "n_cats": 14,
+      "elo": 1380,
+      "n_cats": 15,
       "params_b": null
     },
     {
-      "key": "requesty/grok-4.7",
-      "or_id": "x-ai/grok-4.7",
-      "hf_id": null,
+      "key": "greenpt/glm-5.4",
+      "or_id": "z-ai/glm-5.4",
+      "hf_id": "z-ai/glm-5.4",
       "tier": "workhorse",
       "elo": 1380,
       "n_cats": 14,
       "params_b": null
     },
     {
-      "key": "requesty/glm-5.1",
+      "key": "greenpt/glm-5.1",
       "or_id": "z-ai/glm-5.1",
       "hf_id": "z-ai/glm-5.1",
       "tier": "workhorse",
@@ -243,11 +243,11 @@
       "params_b": null
     },
     {
-      "key": "mistral/mistral-5-nano",
+      "key": "llmgateway/mistral-5-nano",
       "or_id": "mistralai/mistral-5-nano",
       "hf_id": "mistralai/mistral-5-nano",
       "tier": "workhorse",
-      "elo": 1361,
+      "elo": 1359,
       "n_cats": 4,
       "params_b": null
     },
@@ -261,7 +261,7 @@
       "params_b": null
     },
     {
-      "key": "digitalocean/llama-4-maverick",
+      "key": "neon/llama-4-maverick",
       "or_id": "meta-llama/llama-4-maverick",
       "hf_id": "meta-llama/llama-4-maverick",
       "tier": "workhorse",
@@ -334,15 +334,15 @@
     }
   ],
   "_meta": {
-    "generated": "2026-12-25T11:00:08.656955+00:00",
+    "generated": "2026-12-26T11:00:09.300086+00:00",
     "total": 35,
     "by_tier": {
       "frontier": 9,
       "efficient": 16,
       "workhorse": 10
     },
-    "benchmark_categories": 333,
+    "benchmark_categories": 335,
     "hysteresis_holds": 0,
-    "cap_dropped": 100
+    "cap_dropped": 101
   }
 }
